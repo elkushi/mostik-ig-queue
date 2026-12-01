@@ -17,8 +17,8 @@
     "notes": ""
   },
   "approved": true,
-  "status": "queued",
-  "attempts": 2,
+  "status": "failed",
+  "attempts": 3,
   "error": "IG_TOKEN is empty",
   "published": null,
   "stats": null,
