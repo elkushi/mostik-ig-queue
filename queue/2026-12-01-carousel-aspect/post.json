@@ -24,8 +24,8 @@
   },
   "approved": true,
   "status": "queued",
-  "attempts": 0,
-  "error": null,
+  "attempts": 1,
+  "error": "IG_TOKEN is empty",
   "published": null,
   "stats": null,
   "checks": {
