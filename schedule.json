@@ -39,6 +39,18 @@
       "folder": "videos/33-мы знакомы"
     },
     {
+      "at": "2026-12-04 23:00",
+      "folder": "videos/61-выходите type",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-05 10:00",
+      "folder": "videos/63-девушка pixel",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-05 11:00",
       "folder": "carousels/1-начни здесь"
     },
@@ -63,6 +75,18 @@
       "folder": "videos/15-не свисти"
     },
     {
+      "at": "2026-12-05 23:00",
+      "folder": "videos/64-выходите puppets",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-06 10:00",
+      "folder": "videos/58-девушка map",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-06 13:00",
       "folder": "videos/17-ну всё я пошёл"
     },
@@ -81,6 +105,12 @@
     {
       "at": "2026-12-06 21:00",
       "folder": "videos/36-поставь положи"
+    },
+    {
+      "at": "2026-12-06 23:00",
+      "folder": "videos/68-выходите lubok",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
     },
     {
       "at": "2026-12-07 10:00",
