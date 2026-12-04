@@ -59,11 +59,23 @@ class Instagram:
         return self.t("POST", f"{self.base}/{path}", data)
 
     # -- account ---------------------------------------------------------
+    @property
+    def facebook_login(self) -> bool:
+        """Token from Facebook Login (Page token, graph.facebook.com) instead of Instagram Login."""
+        return "graph.facebook.com" in self.host
+
     def whoami(self) -> dict:
+        if self.facebook_login:  # `me` is the Page here; ask the Instagram account itself
+            me = self.get(self.user_id, fields="id,username,followers_count,media_count")
+            me["user_id"] = me.get("id")
+            return me
         return self.get("me", fields="user_id,username,account_type,followers_count,media_count")
 
     def refresh_token(self) -> dict:
-        """New long-lived token, valid 60 days. The current one must be 24 h+ old."""
+        """New long-lived token, valid 60 days. The current one must be 24 h+ old.
+        A Page token (Facebook Login) made from a long-lived user token never expires: nothing to do."""
+        if self.facebook_login:
+            return {"skipped": "page token does not expire"}
         url = f"{self.host}/refresh_access_token?" + urllib.parse.urlencode(
             {"grant_type": "ig_refresh_token", "access_token": self.token})
         return self.t("GET", url, None)
@@ -112,11 +124,67 @@ class Instagram:
         self.wait_ready(cid, timeout_s=180)
         return self._publish(cid)
 
-    def publish_reel(self, video_url: str, caption: str, cover_url: str | None = None) -> dict:
-        data = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    def publish_reel(self, video_url: str, caption: str, cover_url: str | None = None, share_to_feed: bool = False) -> dict:
+        # Moustafa 2026-12-02: Reels only in the Reels tab; the posts grid is for carousels and images.
+        data = {"media_type": "REELS", "video_url": video_url, "caption": caption,
+                "share_to_feed": "true" if share_to_feed else "false"}
         if cover_url:
             data["cover_url"] = cover_url
         cid = self.post(f"{self.user_id}/media", **data)["id"]
+        self.wait_ready(cid, timeout_s=900, every_s=10)
+        return self._publish(cid)
+
+    def publish_story_file(self, path: str) -> dict:
+        """Post a local video as a Story (resumable upload, Facebook Login tokens). Stories have no caption."""
+        return self._upload_and_publish(path, media_type="STORIES")
+
+    def _upload_and_publish(self, path: str, **params) -> dict:
+        import os
+        cid = self.post(f"{self.user_id}/media", upload_type="resumable", **params)["id"]
+        version = self.base.rstrip("/").rsplit("/", 1)[-1] if self.base != self.host else "v21.0"
+        req = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}", method="POST",
+                                     data=open(path, "rb").read(),
+                                     headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(os.path.getsize(path))})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                res = json.loads(r.read().decode() or "{}")
+        except urllib.error.HTTPError as e:
+            raise IgError(f"upload failed HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+        if not res.get("success"):
+            raise IgError(f"upload failed: {res}")
+        self.wait_ready(cid, timeout_s=900, every_s=10)
+        return self._publish(cid)
+
+    def publish_reel_file(self, path: str, caption: str, share_to_feed: bool = False, thumb_offset_ms: int = 1500,
+                          trial: str | None = None, ai_label: bool = False) -> dict:
+        """Upload a local video straight to Instagram (resumable upload): no public URL needed.
+        Facebook Login tokens only (graph.facebook.com).
+        trial: "MANUAL" or "SS_PERFORMANCE" = Trial Reel, shown to non-followers first (trial_params, API since 2025-12-03).
+        ai_label: is_ai_generated=true (Instagram's "AI info" label). If Instagram rejects the label field, the Reel
+        is created without it and the error is noted (a label problem never blocks a post)."""
+        import os
+        size = os.path.getsize(path)
+        params = dict(media_type="REELS", upload_type="resumable", caption=caption,
+                      share_to_feed="true" if share_to_feed else "false", thumb_offset=str(thumb_offset_ms))
+        if trial: params["trial_params"] = json.dumps({"graduation_strategy": trial})
+        if ai_label: params["is_ai_generated"] = "true"
+        try:
+            cid = self.post(f"{self.user_id}/media", **params)["id"]
+        except IgError as e:
+            if not ai_label or "is_ai_generated" not in str(e): raise
+            params.pop("is_ai_generated"); self.label_error = str(e)[:200]
+            cid = self.post(f"{self.user_id}/media", **params)["id"]
+        version = self.base.rstrip("/").rsplit("/", 1)[-1] if self.base != self.host else "v21.0"
+        req = urllib.request.Request(f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}", method="POST",
+                                     data=open(path, "rb").read(),
+                                     headers={"Authorization": f"OAuth {self.token}", "offset": "0", "file_size": str(size)})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                res = json.loads(r.read().decode() or "{}")
+        except urllib.error.HTTPError as e:
+            raise IgError(f"upload failed HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+        if not res.get("success"):
+            raise IgError(f"upload failed: {res}")
         self.wait_ready(cid, timeout_s=900, every_s=10)
         return self._publish(cid)
 

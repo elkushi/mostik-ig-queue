@@ -1,11 +1,8 @@
 name: publish
 # Carousel 12:00 UTC, Reel 17:00 UTC (times in config.json; posts carry their own time).
 # Runs a few minutes after each slot; GitHub cron can be late, the script publishes anything due.
+# DISABLED 2026-12-02: replaced by publish-cloud.yml (the queue/ folder holds the stale week-1 plan).
 on:
-  schedule:
-    - cron: "5 12 * * *"
-    - cron: "5 17 * * *"
-    - cron: "35 20 * * *"   # catch-up run if an earlier one was skipped or failed
   workflow_dispatch:
     inputs:
       dry_run: { description: "Dry run (publish nothing)", type: boolean, default: false }

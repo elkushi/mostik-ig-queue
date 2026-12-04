@@ -3,3 +3,4 @@
 __pycache__/
 staging/
 *.pyc
+cloud/posts/*/video.mp4
