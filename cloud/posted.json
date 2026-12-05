@@ -66,5 +66,10 @@
   "permalink": "https://www.instagram.com/reel/Dgk4EQHNRPn/",
   "story_id": "17977732610949402",
   "at": "2026-12-05 21:02"
+ },
+ "2026-12-05 23:00|reel-aec6f59e98|reel": {
+  "status": "error",
+  "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "at": "2026-12-05 23:02"
  }
 }
