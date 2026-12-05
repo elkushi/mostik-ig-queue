@@ -1,8 +1,7 @@
 name: publish-cloud
 # Posts Reels, Stories and carousels from cloud/schedule.json - laptop can be off; GitHub's servers need no VPN.
+# Manual one-shot runs only since 2026-12-05; scheduled posting = publish-runner.yml
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
     inputs:
       dry_run: { description: "Dry run (publish nothing)", type: boolean, default: true }

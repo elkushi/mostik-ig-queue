@@ -1,0 +1,45 @@
+name: publish-runner
+# Always-on cloud publisher (added 2026-12-05): GitHub's */15 schedule fired only twice in 24 h, so posts were missed
+# whenever the laptop was off. This job stays awake ~5h40m, checks the queue every 2 min (git pull first, so new
+# schedule pushes are picked up), posts what is due via cloud_post.py, commits posted.json, then starts its own
+# next run (workflow_dispatch by GITHUB_TOKEN is allowed to trigger runs). The hourly cron and the laptop's
+# 15-min dispatch only restart the chain if it ever breaks; the concurrency group keeps exactly one runner alive.
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+concurrency: { group: cloud-publish, cancel-in-progress: false }
+permissions: { contents: write, actions: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Post what is due, every 2 minutes
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name ig-autopilot
+          git config user.email ig-autopilot@users.noreply.github.com
+          end=$((SECONDS + 340*60))
+          while [ $SECONDS -lt $end ]; do
+            git pull -q --rebase || git rebase --abort || true
+            python3 cloud_post.py || echo "::warning::cloud_post reported an error (see posted.json)"
+            if ! git diff --quiet cloud/posted.json; then
+              git add cloud/posted.json
+              git commit -qm "posted: $(date -u +%F' '%H:%M) UTC"
+              for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done
+              sleep 20
+            else
+              sleep 120
+            fi
+          done
+      - name: Start the next runner
+        if: always()
+        run: gh workflow run publish-runner.yml --repo "$GITHUB_REPOSITORY" --ref main
+        env: { GH_TOKEN: "${{ github.token }}" }

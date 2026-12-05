@@ -26,33 +26,10 @@
       "folder": "videos/10-скучаю по тебе"
     },
     {
-      "at": "2026-12-04 19:00",
-      "folder": "carousels/3-читал или прочитал"
-    },
-    {
-      "at": "2026-12-04 19:45",
-      "folder": "videos/8-ни пуха ни пера",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-04 21:00",
-      "folder": "videos/33-мы знакомы"
-    },
-    {
       "at": "2026-12-04 23:00",
       "folder": "videos/61-выходите type",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-05 10:00",
-      "folder": "videos/63-девушка pixel",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-05 11:00",
-      "folder": "carousels/1-начни здесь"
     },
     {
       "at": "2026-12-05 13:00",
@@ -64,278 +41,301 @@
     },
     {
       "at": "2026-12-05 17:00",
-      "folder": "videos/14-медвежья услуга"
+      "folder": "videos/8-ни пуха ни пера",
+      "ai_label": true
     },
     {
       "at": "2026-12-05 19:00",
-      "folder": "carousels/5-глаголы движения квиз"
+      "folder": "carousels/3-читал или прочитал"
     },
     {
       "at": "2026-12-05 21:00",
-      "folder": "videos/15-не свисти"
+      "folder": "videos/33-мы знакомы"
     },
     {
       "at": "2026-12-05 23:00",
-      "folder": "videos/64-выходите puppets",
+      "folder": "videos/63-девушка pixel",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-06 10:00",
-      "folder": "videos/58-девушка map",
+      "folder": "videos/64-выходите puppets",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-06 13:00",
-      "folder": "videos/17-ну всё я пошёл"
+      "folder": "videos/14-медвежья услуга"
     },
     {
       "at": "2026-12-06 15:00",
-      "folder": "carousels/6-фразы для рабочих писем"
+      "folder": "carousels/1-начни здесь"
     },
     {
       "at": "2026-12-06 17:00",
-      "folder": "videos/18-присядем на дорожку"
+      "folder": "videos/15-не свисти"
     },
     {
       "at": "2026-12-06 19:00",
-      "folder": "carousels/7-насколько ты уверен"
+      "folder": "carousels/5-глаголы движения квиз"
     },
     {
       "at": "2026-12-06 21:00",
-      "folder": "videos/36-поставь положи"
+      "folder": "videos/17-ну всё я пошёл"
     },
     {
       "at": "2026-12-06 23:00",
-      "folder": "videos/68-выходите lubok",
+      "folder": "videos/58-девушка map",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-07 10:00",
-      "folder": "videos/43-порог chat",
+      "folder": "videos/68-выходите lubok",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-07 13:00",
+      "folder": "videos/18-присядем на дорожку"
+    },
+    {
+      "at": "2026-12-07 15:00",
+      "folder": "carousels/6-фразы для рабочих писем"
+    },
+    {
+      "at": "2026-12-07 17:00",
+      "folder": "videos/36-поставь положи"
+    },
+    {
+      "at": "2026-12-07 19:00",
+      "folder": "carousels/7-насколько ты уверен"
+    },
+    {
+      "at": "2026-12-07 21:00",
       "folder": "videos/21-ну",
       "ai_label": true
     },
     {
-      "at": "2026-12-07 15:00",
-      "folder": "carousels/8-итоги недели 1"
-    },
-    {
-      "at": "2026-12-07 17:00",
-      "folder": "videos/19-стоять пять уровней",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-07 19:00",
-      "folder": "carousels/9-числа от 1 до 10"
-    },
-    {
-      "at": "2026-12-07 21:00",
-      "folder": "videos/5-Карим эпизод 1 кофе",
-      "ai_label": true
-    },
-    {
       "at": "2026-12-07 23:00",
-      "folder": "videos/44-борода whiteboard",
+      "folder": "videos/43-порог chat",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-08 10:00",
-      "folder": "videos/45-порог whiteboard",
+      "folder": "videos/44-борода whiteboard",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-08 13:00",
-      "folder": "videos/13-Карим эпизод 2 приятно",
+      "folder": "videos/19-стоять пять уровней",
       "ai_label": true
     },
     {
       "at": "2026-12-08 15:00",
-      "folder": "carousels/10-один глагол шесть приставок"
+      "folder": "carousels/8-итоги недели 1"
     },
     {
       "at": "2026-12-08 17:00",
-      "folder": "videos/16-в Москве или в Москву",
+      "folder": "videos/5-Карим эпизод 1 кофе",
       "ai_label": true
     },
     {
       "at": "2026-12-08 19:00",
-      "folder": "carousels/11-в аптеке"
+      "folder": "carousels/9-числа от 1 до 10"
     },
     {
       "at": "2026-12-08 21:00",
-      "folder": "videos/6-ты или вы",
+      "folder": "videos/13-Карим эпизод 2 приятно",
       "ai_label": true
     },
     {
       "at": "2026-12-08 23:00",
-      "folder": "videos/46-борода paintings",
+      "folder": "videos/45-порог whiteboard",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-09 10:00",
-      "folder": "videos/47-порог 3d",
+      "folder": "videos/46-борода paintings",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-09 13:00",
-      "folder": "videos/22-Михаил Миша мишка",
+      "folder": "videos/16-в Москве или в Москву",
       "ai_label": true
     },
     {
       "at": "2026-12-09 15:00",
-      "folder": "carousels/12-числа и существительные квиз"
+      "folder": "carousels/10-один глагол шесть приставок"
     },
     {
       "at": "2026-12-09 17:00",
-      "folder": "videos/23-как дела",
+      "folder": "videos/6-ты или вы",
       "ai_label": true
     },
     {
       "at": "2026-12-09 19:00",
-      "folder": "carousels/13-вежливо не согласиться"
+      "folder": "carousels/11-в аптеке"
     },
     {
       "at": "2026-12-09 21:00",
-      "folder": "videos/25-взять пять уровней",
+      "folder": "videos/22-Михаил Миша мишка",
       "ai_label": true
     },
     {
       "at": "2026-12-09 23:00",
-      "folder": "videos/48-борода stickman",
+      "folder": "videos/47-порог 3d",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-10 10:00",
-      "folder": "videos/49-порог stickman",
+      "folder": "videos/48-борода stickman",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-10 13:00",
-      "folder": "videos/24-руки не доходят",
+      "folder": "videos/23-как дела",
       "ai_label": true
     },
     {
       "at": "2026-12-10 15:00",
-      "folder": "carousels/14-четыре способа сказать но"
+      "folder": "carousels/12-числа и существительные квиз"
     },
     {
       "at": "2026-12-10 17:00",
-      "folder": "videos/26-буквы-обманщики",
+      "folder": "videos/25-взять пять уровней",
       "ai_label": true
     },
     {
       "at": "2026-12-10 19:00",
-      "folder": "carousels/15-итоги недели 2"
+      "folder": "carousels/13-вежливо не согласиться"
     },
     {
       "at": "2026-12-10 21:00",
-      "folder": "videos/27-мне скучно",
+      "folder": "videos/24-руки не доходят",
       "ai_label": true
     },
     {
       "at": "2026-12-10 23:00",
-      "folder": "videos/50-борода chat",
+      "folder": "videos/49-порог stickman",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-11 10:00",
-      "folder": "videos/51-порог paintings",
+      "folder": "videos/50-борода chat",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-11 13:00",
+      "folder": "videos/26-буквы-обманщики",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-11 15:00",
+      "folder": "carousels/14-четыре способа сказать но"
+    },
+    {
+      "at": "2026-12-11 17:00",
+      "folder": "videos/27-мне скучно",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-11 19:00",
+      "folder": "carousels/15-итоги недели 2"
+    },
+    {
+      "at": "2026-12-11 21:00",
       "folder": "videos/28-здравствуйте",
       "ai_label": true
     },
     {
-      "at": "2026-12-11 17:00",
-      "folder": "videos/29-короче",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-11 21:00",
-      "folder": "videos/30-на здоровье",
-      "ai_label": true
-    },
-    {
       "at": "2026-12-11 23:00",
+      "folder": "videos/51-порог paintings",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-12 10:00",
       "folder": "videos/52-борода 3d",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
       "at": "2026-12-12 13:00",
-      "folder": "videos/31-Снегурочка",
+      "folder": "videos/29-короче",
       "ai_label": true
     },
     {
       "at": "2026-12-12 17:00",
-      "folder": "videos/32-лапша на уши",
+      "folder": "videos/30-на здоровье",
       "ai_label": true
     },
     {
       "at": "2026-12-12 21:00",
-      "folder": "videos/11-тапочки",
+      "folder": "videos/31-Снегурочка",
       "ai_label": true
     },
     {
       "at": "2026-12-13 13:00",
-      "folder": "videos/34-на кухне медленно",
+      "folder": "videos/32-лапша на уши",
       "ai_label": true
     },
     {
       "at": "2026-12-13 17:00",
-      "folder": "videos/35-Карим эпизод 3 ешь",
+      "folder": "videos/11-тапочки",
       "ai_label": true
     },
     {
       "at": "2026-12-13 21:00",
-      "folder": "videos/20-Новый год",
+      "folder": "videos/34-на кухне медленно",
       "ai_label": true
     },
     {
       "at": "2026-12-14 13:00",
-      "folder": "videos/37-дело пять уровней",
+      "folder": "videos/35-Карим эпизод 3 ешь",
       "ai_label": true
     },
     {
       "at": "2026-12-14 17:00",
-      "folder": "videos/38-у меня есть кот",
+      "folder": "videos/20-Новый год",
       "ai_label": true
     },
     {
       "at": "2026-12-14 21:00",
-      "folder": "videos/39-я не знаю",
+      "folder": "videos/37-дело пять уровней",
       "ai_label": true
     },
     {
       "at": "2026-12-15 13:00",
-      "folder": "videos/40-прописи",
+      "folder": "videos/38-у меня есть кот",
       "ai_label": true
     },
     {
       "at": "2026-12-15 17:00",
-      "folder": "videos/41-рак на горе",
+      "folder": "videos/39-я не знаю",
       "ai_label": true
     },
     {
       "at": "2026-12-15 21:00",
+      "folder": "videos/40-прописи",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-16 13:00",
+      "folder": "videos/41-рак на горе",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-16 17:00",
       "folder": "videos/42-с наступающим",
       "ai_label": true
     },
