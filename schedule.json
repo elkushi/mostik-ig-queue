@@ -285,6 +285,18 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-12 23:00",
+      "folder": "videos/53-выходите map",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-13 10:00",
+      "folder": "videos/54-девушка papercut",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-13 13:00",
       "folder": "videos/32-лапша на уши",
       "ai_label": true
@@ -297,6 +309,18 @@
     {
       "at": "2026-12-13 21:00",
       "folder": "videos/34-на кухне медленно",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-13 23:00",
+      "folder": "videos/56-выходите comic",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-14 10:00",
+      "folder": "videos/55-девушка lubok",
+      "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {
@@ -315,6 +339,18 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-14 23:00",
+      "folder": "videos/60-выходите pixel",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-15 10:00",
+      "folder": "videos/59-девушка comic",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-15 13:00",
       "folder": "videos/38-у меня есть кот",
       "ai_label": true
@@ -330,6 +366,18 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-15 23:00",
+      "folder": "videos/65-выходите papercut",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-16 10:00",
+      "folder": "videos/62-девушка notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-16 13:00",
       "folder": "videos/41-рак на горе",
       "ai_label": true
@@ -337,6 +385,24 @@
     {
       "at": "2026-12-16 17:00",
       "folder": "videos/42-с наступающим",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-16 23:00",
+      "folder": "videos/57-выходите notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-17 10:00",
+      "folder": "videos/66-девушка type",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2026-12-17 23:00",
+      "folder": "videos/67-девушка puppets",
+      "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
     {

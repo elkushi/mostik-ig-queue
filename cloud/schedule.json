@@ -442,6 +442,22 @@
    "ai_label": true
   },
   {
+   "at": "2026-12-12 23:00",
+   "type": "reel",
+   "id": "reel-ec9ebc559b",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-13 10:00",
+   "type": "reel",
+   "id": "reel-75ee1ffe71",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
    "at": "2026-12-13 13:00",
    "type": "reel",
    "id": "reel-26e21bbb53",
@@ -463,6 +479,22 @@
    "id": "reel-aab2ba164a",
    "story": true,
    "trial": null,
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-13 23:00",
+   "type": "reel",
+   "id": "reel-b860427751",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-14 10:00",
+   "type": "reel",
+   "id": "reel-24ec31aa33",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
    "ai_label": true
   },
   {
@@ -490,6 +522,22 @@
    "ai_label": true
   },
   {
+   "at": "2026-12-14 23:00",
+   "type": "reel",
+   "id": "reel-792584fae1",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-15 10:00",
+   "type": "reel",
+   "id": "reel-bb7cb5cac3",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
    "at": "2026-12-15 13:00",
    "type": "reel",
    "id": "reel-700f5a2498",
@@ -514,6 +562,22 @@
    "ai_label": true
   },
   {
+   "at": "2026-12-15 23:00",
+   "type": "reel",
+   "id": "reel-3d585322d4",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-16 10:00",
+   "type": "reel",
+   "id": "reel-1372ed9695",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
    "at": "2026-12-16 13:00",
    "type": "reel",
    "id": "reel-2f90316362",
@@ -527,6 +591,30 @@
    "id": "reel-a5f338ede3",
    "story": true,
    "trial": null,
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-16 23:00",
+   "type": "reel",
+   "id": "reel-c65653c2e3",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-17 10:00",
+   "type": "reel",
+   "id": "reel-06f93792f4",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
+  },
+  {
+   "at": "2026-12-17 23:00",
+   "type": "reel",
+   "id": "reel-7e233837c6",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
    "ai_label": true
   },
   {
