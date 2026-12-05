@@ -159,7 +159,7 @@
     },
     {
       "at": "2026-12-08 23:00",
-      "folder": "videos/45-порог whiteboard",
+      "folder": "videos/47-порог 3d",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
@@ -194,7 +194,7 @@
     },
     {
       "at": "2026-12-09 23:00",
-      "folder": "videos/47-порог 3d",
+      "folder": "videos/45-порог whiteboard",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
@@ -229,7 +229,7 @@
     },
     {
       "at": "2026-12-10 23:00",
-      "folder": "videos/49-порог stickman",
+      "folder": "videos/51-порог paintings",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
@@ -264,7 +264,7 @@
     },
     {
       "at": "2026-12-11 23:00",
-      "folder": "videos/51-порог paintings",
+      "folder": "videos/49-порог stickman",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
@@ -372,7 +372,7 @@
     },
     {
       "at": "2026-12-15 23:00",
-      "folder": "videos/65-выходите papercut",
+      "folder": "videos/57-выходите notebook",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
@@ -394,7 +394,7 @@
     },
     {
       "at": "2026-12-16 23:00",
-      "folder": "videos/57-выходите notebook",
+      "folder": "videos/65-выходите papercut",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
     },
