@@ -56,27 +56,32 @@
       "at": "2026-12-05 23:00",
       "folder": "videos/63-девушка pixel",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "upload failed 2026-12-05 23:02 (IG ProcessingFailedError, not retriable); no qa/motion PASS on file, so no new slot until gated; same script as #58"
     },
     {
       "at": "2026-12-06 10:00",
       "folder": "videos/64-выходите puppets",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-06 17:00",
       "folder": "videos/14-медвежья услуга",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-06 15:00",
-      "folder": "carousels/1-начни здесь"
+      "folder": "carousels/1-начни здесь",
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-06 13:00",
       "folder": "videos/15-не свисти",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-06 19:00",
@@ -85,33 +90,39 @@
     {
       "at": "2026-12-06 21:00",
       "folder": "videos/17-ну всё я пошёл",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-06 23:00",
       "folder": "videos/58-девушка map",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 10:00",
       "folder": "videos/68-выходите lubok",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 13:00",
       "folder": "videos/18-присядем на дорожку",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 15:00",
-      "folder": "carousels/6-фразы для рабочих писем"
+      "folder": "carousels/6-фразы для рабочих писем",
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 17:00",
       "folder": "videos/36-поставь положи",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 19:00",
@@ -120,13 +131,15 @@
     {
       "at": "2026-12-07 21:00",
       "folder": "videos/21-ну",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-07 23:00",
       "folder": "videos/43-порог chat",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
       "at": "2026-12-08 10:00",
