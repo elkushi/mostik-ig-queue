@@ -49,7 +49,8 @@ if "--no-upload" not in sys.argv:
         link.unlink(missing_ok=True); os.link(src, link)
         try: subprocess.run([GH, "release", "upload", REL, str(link), "--repo", REPO, "--clobber"], check=True)
         finally: link.unlink(missing_ok=True)
-    done = {k.split("|")[1] for k, v in posted.items() if v.get("status") in ("ok", "skipped-late")}
+    queued = {p["id"] for p in out} - {k.split("|")[1] for k, v in posted.items() if v.get("status") == "ok"}  # a skipped-late post that was re-slotted (reslot.py) is queued again: keep its video
+    done = {k.split("|")[1] for k, v in posted.items() if v.get("status") in ("ok", "skipped-late")} - queued
     for name in have:
         if name[:-4] in done:
             subprocess.run([GH, "release", "delete-asset", REL, name, "--repo", REPO, "-y"], check=False); print("deleted posted", name)
