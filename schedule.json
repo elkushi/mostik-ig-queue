@@ -144,7 +144,7 @@
     },
     {
       "at": "2026-12-08 13:00",
-      "folder": "videos/19-стоять пять уровней",
+      "folder": "videos/23-как дела",
       "ai_label": true
     },
     {
@@ -162,7 +162,7 @@
     },
     {
       "at": "2026-12-08 21:00",
-      "folder": "videos/13-Карим эпизод 2 приятно",
+      "folder": "videos/29-короче",
       "ai_label": true
     },
     {
@@ -179,7 +179,7 @@
     },
     {
       "at": "2026-12-09 13:00",
-      "folder": "videos/16-в Москве или в Москву",
+      "folder": "videos/39-я не знаю",
       "ai_label": true
     },
     {
@@ -188,7 +188,7 @@
     },
     {
       "at": "2026-12-09 17:00",
-      "folder": "videos/6-ты или вы",
+      "folder": "videos/13-Карим эпизод 2 приятно",
       "ai_label": true
     },
     {
@@ -210,11 +210,6 @@
       "at": "2026-12-10 10:00",
       "folder": "videos/48-борода stickman",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-10 13:00",
-      "folder": "videos/23-как дела",
       "ai_label": true
     },
     {
@@ -283,11 +278,6 @@
       "ai_label": true
     },
     {
-      "at": "2026-12-12 13:00",
-      "folder": "videos/29-короче",
-      "ai_label": true
-    },
-    {
       "at": "2026-12-12 17:00",
       "folder": "videos/30-на здоровье",
       "ai_label": true
@@ -312,11 +302,6 @@
     {
       "at": "2026-12-13 13:00",
       "folder": "videos/32-лапша на уши",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-13 17:00",
-      "folder": "videos/11-тапочки",
       "ai_label": true
     },
     {
@@ -366,11 +351,6 @@
     {
       "at": "2026-12-15 13:00",
       "folder": "videos/38-у меня есть кот",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-15 17:00",
-      "folder": "videos/39-я не знаю",
       "ai_label": true
     },
     {
@@ -445,6 +425,30 @@
     {
       "at": "2026-12-24 15:00",
       "folder": "carousels/22-пожелания на 2027"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/19-стоять пять уровней",
+      "ai_label": true,
+      "hold": "HARD (Latin-letter Russian; #19 also «Мой часы́») qa/2026-12-07.md; parked until a stick-man re-render passes"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/16-в Москве или в Москву",
+      "ai_label": true,
+      "hold": "HARD (Latin-letter Russian; #19 also «Мой часы́») qa/2026-12-07.md; parked until a stick-man re-render passes"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/6-ты или вы",
+      "ai_label": true,
+      "hold": "HARD (Latin-letter Russian; #19 also «Мой часы́») qa/2026-12-07.md; parked until a stick-man re-render passes"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/11-тапочки",
+      "ai_label": true,
+      "hold": "HARD (Latin-letter Russian; #19 also «Мой часы́») qa/2026-12-07.md; parked until a stick-man re-render passes"
     },
     {
       "at": "2099-01-01 00:00",
