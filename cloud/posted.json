@@ -118,5 +118,10 @@
   "status": "error",
   "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "at": "2026-12-07 21:01"
+ },
+ "2026-12-07 23:00|reel-327a997f2b|reel": {
+  "status": "error",
+  "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "at": "2026-12-07 23:01"
  }
 }
