@@ -147,5 +147,11 @@
   "status": "error",
   "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "at": "2026-12-08 17:01"
+ },
+ "2026-12-08 19:00|carousel-1c7294e95c|carousel": {
+  "status": "ok",
+  "media_id": "18138080753493677",
+  "permalink": "https://www.instagram.com/p/DgsYkwJDsCu/",
+  "at": "2026-12-08 19:00"
  }
 }
