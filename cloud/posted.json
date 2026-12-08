@@ -142,5 +142,10 @@
   "media_id": "18129639323515968",
   "permalink": "https://www.instagram.com/p/Dgr9PLpnHm0/",
   "at": "2026-12-08 15:01"
+ },
+ "2026-12-08 17:00|reel-d7395d1ac0|reel": {
+  "status": "error",
+  "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "at": "2026-12-08 17:01"
  }
 }
