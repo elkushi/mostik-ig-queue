@@ -116,25 +116,8 @@
       "folder": "carousels/6-фразы для рабочих писем"
     },
     {
-      "at": "2026-12-07 17:00",
-      "folder": "videos/69-аптека от головы",
-      "ai_label": true
-    },
-    {
       "at": "2026-12-07 19:00",
       "folder": "carousels/7-насколько ты уверен"
-    },
-    {
-      "at": "2026-12-07 21:00",
-      "folder": "videos/70-метро Парк Победы",
-      "ai_label": true
-    },
-    {
-      "at": "2026-12-07 23:00",
-      "folder": "videos/43-порог chat",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "released": "2026-12-07 CMO: soft findings only (motion score missing, SFX level, cover/end card); post and fix forward"
     },
     {
       "at": "2026-12-08 10:00",
@@ -150,11 +133,6 @@
     {
       "at": "2026-12-08 15:00",
       "folder": "carousels/8-итоги недели 1"
-    },
-    {
-      "at": "2026-12-08 17:00",
-      "folder": "videos/5-Карим эпизод 1 кофе",
-      "ai_label": true
     },
     {
       "at": "2026-12-08 19:00",
@@ -188,8 +166,9 @@
     },
     {
       "at": "2026-12-09 17:00",
-      "folder": "videos/13-Карим эпизод 2 приятно",
-      "ai_label": true
+      "folder": "videos/5-Карим эпизод 1 кофе",
+      "ai_label": true,
+      "reslot": "2026-12-08 17:00 -> 2026-12-09 17:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
       "at": "2026-12-09 19:00",
@@ -211,6 +190,12 @@
       "folder": "videos/48-борода stickman",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-10 13:00",
+      "folder": "videos/13-Карим эпизод 2 приятно",
+      "ai_label": true,
+      "reslot": "2026-12-09 17:00 -> 2026-12-10 13:00 (2026-12-08 publisher: ep. 1 took its slot so the episodes stay in order)"
     },
     {
       "at": "2026-12-10 15:00",
@@ -278,6 +263,12 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-12 13:00",
+      "folder": "videos/69-аптека от головы",
+      "ai_label": true,
+      "reslot": "2026-12-07 17:00 -> 2026-12-12 13:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
+    },
+    {
       "at": "2026-12-12 17:00",
       "folder": "videos/30-на здоровье",
       "ai_label": true
@@ -303,6 +294,12 @@
       "at": "2026-12-13 13:00",
       "folder": "videos/32-лапша на уши",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-13 17:00",
+      "folder": "videos/70-метро Парк Победы",
+      "ai_label": true,
+      "reslot": "2026-12-07 21:00 -> 2026-12-13 17:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
       "at": "2026-12-13 21:00",
@@ -397,6 +394,14 @@
       "folder": "videos/67-девушка puppets",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-18 10:00",
+      "folder": "videos/43-порог chat",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "released": "2026-12-07 CMO: soft findings only (motion score missing, SFX level, cover/end card); post and fix forward",
+      "reslot": "2026-12-07 23:00 -> 2026-12-18 10:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
       "at": "2026-12-18 15:00",
