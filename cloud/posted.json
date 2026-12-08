@@ -123,5 +123,11 @@
   "status": "error",
   "error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "at": "2026-12-07 23:01"
+ },
+ "2026-12-08 10:00|reel-3517a0b97d|reel": {
+  "status": "ok",
+  "media_id": "18042255311850243",
+  "permalink": "https://www.instagram.com/reel/Dgra6psOcCQ/",
+  "at": "2026-12-08 10:02"
  }
 }
