@@ -37,8 +37,15 @@ def main():
             if e["type"] == "reel":
                 if not (d / "video.mp4").exists():  # videos live as release assets, not in git (sync_cloud.py)
                     subprocess.run(["gh", "release", "download", "media-reels", "--repo", REPO, "-p", f"{e['id']}.mp4", "-O", str(d / "video.mp4"), "--clobber"], check=True)
-                r = ig.publish_reel_file(str(d / "video.mp4"), cap, trial=e.get("trial"), ai_label=bool(e.get("ai_label")))
-                rec = {"status": "ok", "media_id": r["media_id"], "permalink": r.get("permalink")}
+                try:
+                    r = ig.publish_reel_file(str(d / "video.mp4"), cap, trial=e.get("trial"), ai_label=bool(e.get("ai_label")))
+                    route = "upload"
+                except IgError as x:  # 2026-12-09: resumable upload gave ProcessingFailedError on files Instagram accepts by URL
+                    if "upload failed" not in str(x): raise
+                    print("   direct upload failed, trying the URL route:", str(x)[:120])
+                    url = f"https://github.com/{REPO}/releases/download/media-reels/{e['id']}.mp4"
+                    r = ig.publish_reel(url, cap, trial=e.get("trial"), ai_label=bool(e.get("ai_label"))); route = "url"
+                rec = {"status": "ok", "media_id": r["media_id"], "permalink": r.get("permalink"), "route": route}
                 if e.get("story"):
                     try: rec["story_id"] = ig.publish_story_file(str(d / "video.mp4"))["media_id"]
                     except IgError as x: rec["story_error"] = str(x)[:200]
@@ -55,6 +62,6 @@ def main():
         rec["at"] = f"{dt.datetime.now(MSK):%Y-%m-%d %H:%M}"; posted[key] = rec; done_any = True
         print(json.dumps(rec, ensure_ascii=False))
         break  # one post per run keeps runs short; the next run takes the next one
-    pf.write_text(json.dumps(posted, ensure_ascii=False, indent=1))
+    if not dry: pf.write_text(json.dumps(posted, ensure_ascii=False, indent=1))  # a dry run (often with --now in the future) must never mark real posts skipped-late
     if any(v.get("status") == "error" for k, v in posted.items() if v.get("at", "").startswith(f"{now:%Y-%m-%d}")): sys.exit(1)  # GitHub emails on failure
 main()

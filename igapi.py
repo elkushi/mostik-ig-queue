@@ -124,13 +124,22 @@ class Instagram:
         self.wait_ready(cid, timeout_s=180)
         return self._publish(cid)
 
-    def publish_reel(self, video_url: str, caption: str, cover_url: str | None = None, share_to_feed: bool = False) -> dict:
+    def publish_reel(self, video_url: str, caption: str, cover_url: str | None = None, share_to_feed: bool = False,
+                     trial: str | None = None, ai_label: bool = False) -> dict:
         # Moustafa 2026-12-02: Reels only in the Reels tab; the posts grid is for carousels and images.
+        # 2026-12-09: also the fallback when the resumable upload answers ProcessingFailedError (Instagram fetches the URL itself).
         data = {"media_type": "REELS", "video_url": video_url, "caption": caption,
                 "share_to_feed": "true" if share_to_feed else "false"}
         if cover_url:
             data["cover_url"] = cover_url
-        cid = self.post(f"{self.user_id}/media", **data)["id"]
+        if trial: data["trial_params"] = json.dumps({"graduation_strategy": trial})
+        if ai_label: data["is_ai_generated"] = "true"
+        try:
+            cid = self.post(f"{self.user_id}/media", **data)["id"]
+        except IgError as e:
+            if not ai_label or "is_ai_generated" not in str(e): raise
+            data.pop("is_ai_generated"); self.label_error = str(e)[:200]
+            cid = self.post(f"{self.user_id}/media", **data)["id"]
         self.wait_ready(cid, timeout_s=900, every_s=10)
         return self._publish(cid)
 
