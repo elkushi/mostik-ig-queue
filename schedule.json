@@ -171,10 +171,6 @@
       "reslot": "2026-12-08 17:00 -> 2026-12-09 17:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
-      "at": "2026-12-09 19:00",
-      "folder": "carousels/11-в аптеке"
-    },
-    {
       "at": "2026-12-09 21:00",
       "folder": "videos/22-Михаил Миша мишка",
       "ai_label": true
@@ -192,23 +188,19 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-10 11:00",
+      "folder": "carousels/11-в аптеке"
+    },
+    {
       "at": "2026-12-10 13:00",
       "folder": "videos/13-Карим эпизод 2 приятно",
       "ai_label": true,
       "reslot": "2026-12-09 17:00 -> 2026-12-10 13:00 (2026-12-08 publisher: ep. 1 took its slot so the episodes stay in order)"
     },
     {
-      "at": "2026-12-10 15:00",
-      "folder": "carousels/12-числа и существительные квиз"
-    },
-    {
       "at": "2026-12-10 17:00",
       "folder": "videos/25-взять пять уровней",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-10 19:00",
-      "folder": "carousels/13-вежливо не согласиться"
     },
     {
       "at": "2026-12-10 21:00",
@@ -228,22 +220,18 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-11 11:00",
+      "folder": "carousels/13-вежливо не согласиться"
+    },
+    {
       "at": "2026-12-11 13:00",
       "folder": "videos/26-буквы-обманщики",
       "ai_label": true
     },
     {
-      "at": "2026-12-11 15:00",
-      "folder": "carousels/14-четыре способа сказать но"
-    },
-    {
       "at": "2026-12-11 17:00",
       "folder": "videos/27-мне скучно",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-11 19:00",
-      "folder": "carousels/15-итоги недели 2"
     },
     {
       "at": "2026-12-11 21:00",
@@ -263,6 +251,10 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-12 11:00",
+      "folder": "carousels/26-я наелся"
+    },
+    {
       "at": "2026-12-12 13:00",
       "folder": "videos/69-аптека от головы",
       "ai_label": true,
@@ -272,10 +264,6 @@
       "at": "2026-12-12 17:00",
       "folder": "videos/30-на здоровье",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-12 19:00",
-      "folder": "carousels/24-год года лет"
     },
     {
       "at": "2026-12-12 21:00",
@@ -295,13 +283,13 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-13 11:00",
+      "folder": "carousels/25-не ври"
+    },
+    {
       "at": "2026-12-13 13:00",
       "folder": "videos/32-лапша на уши",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-13 15:00",
-      "folder": "carousels/25-не ври"
     },
     {
       "at": "2026-12-13 17:00",
@@ -327,13 +315,13 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-14 11:00",
+      "folder": "carousels/28-в россии"
+    },
+    {
       "at": "2026-12-14 13:00",
       "folder": "videos/35-Карим эпизод 3 ешь",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-14 15:00",
-      "folder": "carousels/26-я наелся"
     },
     {
       "at": "2026-12-14 17:00",
@@ -390,10 +378,6 @@
       "ai_label": true
     },
     {
-      "at": "2026-12-16 19:00",
-      "folder": "carousels/28-в россии"
-    },
-    {
       "at": "2026-12-16 23:00",
       "folder": "videos/65-выходите papercut",
       "trial": "SS_PERFORMANCE",
@@ -420,32 +404,56 @@
       "reslot": "2026-12-07 23:00 -> 2026-12-18 10:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
-      "at": "2026-12-18 15:00",
-      "folder": "carousels/16-зимняя погода"
-    },
-    {
-      "at": "2026-12-19 15:00",
-      "folder": "carousels/17-ёлка и подарки"
-    },
-    {
-      "at": "2026-12-20 15:00",
-      "folder": "carousels/18-планы на каникулы"
-    },
-    {
-      "at": "2026-12-21 15:00",
+      "at": "2026-12-21 11:00",
       "folder": "carousels/19-новогодний стол"
     },
     {
-      "at": "2026-12-22 15:00",
+      "at": "2026-12-22 11:00",
       "folder": "carousels/20-с новым годом"
     },
     {
-      "at": "2026-12-23 15:00",
-      "folder": "carousels/21-на корпоративе"
+      "at": "2026-12-24 11:00",
+      "folder": "carousels/22-пожелания на 2027"
     },
     {
-      "at": "2026-12-24 15:00",
-      "folder": "carousels/22-пожелания на 2027"
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/12-числа и существительные квиз",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/14-четыре способа сказать но",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/15-итоги недели 2",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/24-год года лет",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/16-зимняя погода",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/17-ёлка и подарки",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/18-планы на каникулы",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "carousels/21-на корпоративе",
+      "hold": "parked 2026-12-09: Gzhel carousel format retired (10 posted, avg reach 37 vs Reels ~1,000); kept for a possible restyle"
     },
     {
       "at": "2099-01-01 00:00",
