@@ -221,7 +221,9 @@
     },
     {
       "at": "2026-12-11 11:00",
-      "folder": "carousels/13-вежливо не согласиться"
+      "folder": "carousels/36-короче комикс",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-11 13:00",
@@ -232,6 +234,12 @@
       "at": "2026-12-11 17:00",
       "folder": "videos/27-мне скучно",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-11 19:00",
+      "folder": "carousels/37-мне надо",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-11 21:00",
@@ -252,7 +260,9 @@
     },
     {
       "at": "2026-12-12 11:00",
-      "folder": "carousels/26-я наелся"
+      "folder": "carousels/38-зима чат",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-12 13:00",
@@ -264,6 +274,10 @@
       "at": "2026-12-12 17:00",
       "folder": "videos/30-на здоровье",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-12 19:00",
+      "folder": "carousels/13-вежливо не согласиться"
     },
     {
       "at": "2026-12-12 21:00",
@@ -284,7 +298,9 @@
     },
     {
       "at": "2026-12-13 11:00",
-      "folder": "carousels/25-не ври"
+      "folder": "carousels/39-у меня есть время",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-13 13:00",
@@ -296,6 +312,12 @@
       "folder": "videos/70-метро Парк Победы",
       "ai_label": true,
       "reslot": "2026-12-07 21:00 -> 2026-12-13 17:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
+    },
+    {
+      "at": "2026-12-13 19:00",
+      "folder": "carousels/40-как дела комикс",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-13 21:00",
@@ -316,7 +338,7 @@
     },
     {
       "at": "2026-12-14 11:00",
-      "folder": "carousels/28-в россии"
+      "folder": "carousels/26-я наелся"
     },
     {
       "at": "2026-12-14 13:00",
@@ -327,6 +349,12 @@
       "at": "2026-12-14 17:00",
       "folder": "videos/20-Новый год",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-14 19:00",
+      "folder": "carousels/41-корпоратив чат",
+      "ai_label": false,
+      "experiment": "E6"
     },
     {
       "at": "2026-12-14 21:00",
@@ -344,6 +372,10 @@
       "folder": "videos/59-девушка comic",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-15 11:00",
+      "folder": "carousels/25-не ври"
     },
     {
       "at": "2026-12-15 13:00",
@@ -366,6 +398,10 @@
       "folder": "videos/62-девушка notebook",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
+    },
+    {
+      "at": "2026-12-16 11:00",
+      "folder": "carousels/28-в россии"
     },
     {
       "at": "2026-12-16 13:00",
