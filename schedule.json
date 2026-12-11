@@ -272,8 +272,9 @@
     },
     {
       "at": "2026-12-12 17:00",
-      "folder": "videos/30-на здоровье",
-      "ai_label": true
+      "folder": "videos/75-тапочки у двери",
+      "ai_label": true,
+      "series": "Surviving in Russia 1/5"
     },
     {
       "at": "2026-12-12 19:00",
@@ -281,8 +282,9 @@
     },
     {
       "at": "2026-12-12 21:00",
-      "folder": "videos/31-Снегурочка",
-      "ai_label": true
+      "folder": "videos/76-чтение A1",
+      "ai_label": true,
+      "series": "Reading challenge 1/5"
     },
     {
       "at": "2026-12-12 23:00",
@@ -383,6 +385,12 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-15 17:00",
+      "folder": "videos/30-на здоровье",
+      "ai_label": true,
+      "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12)"
+    },
+    {
       "at": "2026-12-15 21:00",
       "folder": "videos/40-прописи",
       "ai_label": true
@@ -435,6 +443,12 @@
       "folder": "videos/69-аптека от головы",
       "ai_label": true,
       "reslot": "2026-12-07 17:00 -> 2026-12-12 13:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy); 2026-12-12 13:00 -> 2026-12-17 17:00 (2026-12-11 publisher: series #74 took 12-12 13:00 per CMO 2026-12-10; next free normal slot off the Surviving-in-Russia days 12-12..12-16, since #69 is a Karim situation)"
+    },
+    {
+      "at": "2026-12-17 21:00",
+      "folder": "videos/31-Снегурочка",
+      "ai_label": true,
+      "reslot": "2026-12-12 21:00 -> 2026-12-17 21:00 (2026-12-11 publisher: series #76 Reading challenge A1 took 12-12 21:00 per CMO 2026-12-10; New Year topic kept before 12-31; not 12-16 next to #42 (both Russia in 30 seconds), and 12-17 21:00 is a normal slot no series will claim)"
     },
     {
       "at": "2026-12-17 23:00",
