@@ -266,9 +266,9 @@
     },
     {
       "at": "2026-12-12 13:00",
-      "folder": "videos/69-аптека от головы",
+      "folder": "videos/74-слова из арабского",
       "ai_label": true,
-      "reslot": "2026-12-07 17:00 -> 2026-12-12 13:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
+      "series": "Words from your language 1/6"
     },
     {
       "at": "2026-12-12 17:00",
@@ -426,6 +426,17 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-17 11:00",
+      "folder": "carousels/27-минуточку",
+      "ai_label": false
+    },
+    {
+      "at": "2026-12-17 17:00",
+      "folder": "videos/69-аптека от головы",
+      "ai_label": true,
+      "reslot": "2026-12-07 17:00 -> 2026-12-12 13:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy); 2026-12-12 13:00 -> 2026-12-17 17:00 (2026-12-11 publisher: series #74 took 12-12 13:00 per CMO 2026-12-10; next free normal slot off the Surviving-in-Russia days 12-12..12-16, since #69 is a Karim situation)"
+    },
+    {
       "at": "2026-12-17 23:00",
       "folder": "videos/67-девушка puppets",
       "trial": "SS_PERFORMANCE",
@@ -440,6 +451,29 @@
       "reslot": "2026-12-07 23:00 -> 2026-12-18 10:00 (2026-12-08 publisher: IG ProcessingFailedError, re-encoded copy)"
     },
     {
+      "at": "2026-12-18 11:00",
+      "folder": "carousels/33-да ну",
+      "ai_label": false
+    },
+    {
+      "at": "2026-12-18 13:00",
+      "folder": "videos/73-пустой кошелёк",
+      "ai_label": true,
+      "note": "2026-12-11 publisher: first free normal slot off the Surviving-in-Russia days (Karim situation) and not on 12-17 with #69 (rule 12, situation template)"
+    },
+    {
+      "at": "2026-12-19 11:00",
+      "folder": "carousels/35-водить за нос",
+      "ai_label": false
+    },
+    {
+      "at": "2026-12-20 11:00",
+      "folder": "carousels/32-никогда",
+      "ai_label": false,
+      "after": "videos/41-рак на горе",
+      "note": "slide 4 + caption point to Reel #41: must post >= 1 day after #41 actually posts; if #41 moves, move this"
+    },
+    {
       "at": "2026-12-21 11:00",
       "folder": "carousels/19-новогодний стол"
     },
@@ -448,8 +482,18 @@
       "folder": "carousels/20-с новым годом"
     },
     {
+      "at": "2026-12-23 11:00",
+      "folder": "carousels/29-садитесь или сядьте",
+      "ai_label": false
+    },
+    {
       "at": "2026-12-24 11:00",
       "folder": "carousels/22-пожелания на 2027"
+    },
+    {
+      "at": "2026-12-25 11:00",
+      "folder": "carousels/34-ещё или уже",
+      "ai_label": false
     },
     {
       "at": "2099-01-01 00:00",
