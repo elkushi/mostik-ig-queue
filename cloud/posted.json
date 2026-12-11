@@ -297,5 +297,12 @@
   "route": "upload",
   "story_error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "at": "2026-12-11 21:01"
+ },
+ "2026-12-11 23:00|reel-a641164711|reel": {
+  "status": "ok",
+  "media_id": "18137500309806462",
+  "permalink": "https://www.instagram.com/reel/Dg0inuFtVQ0/",
+  "route": "upload",
+  "at": "2026-12-11 23:02"
  }
 }
