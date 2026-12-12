@@ -317,5 +317,13 @@
   "media_id": "17986862223130398",
   "permalink": "https://www.instagram.com/p/Dg107ZojBUI/",
   "at": "2026-12-12 11:01"
+ },
+ "2026-12-12 13:00|reel-7016f5823b|reel": {
+  "status": "ok",
+  "media_id": "18095075648243682",
+  "permalink": "https://www.instagram.com/reel/Dg2CutTSoPL/",
+  "route": "url",
+  "story_error": "upload failed HTTP 400: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "at": "2026-12-12 13:03"
  }
 }
