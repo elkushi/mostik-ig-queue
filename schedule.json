@@ -350,8 +350,9 @@
     },
     {
       "at": "2026-12-14 17:00",
-      "folder": "videos/20-Новый год",
-      "ai_label": true
+      "folder": "videos/79-к чаю",
+      "ai_label": true,
+      "note": "series Surviving in Russia ep. 2 (brief cmo/briefs/done/2026-12-13-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14"
     },
     {
       "at": "2026-12-14 19:00",
@@ -483,6 +484,12 @@
       "folder": "videos/73-пустой кошелёк",
       "ai_label": true,
       "note": "2026-12-11 publisher: first free normal slot off the Surviving-in-Russia days (Karim situation) and not on 12-17 with #69 (rule 12, situation template)"
+    },
+    {
+      "at": "2026-12-18 21:00",
+      "folder": "videos/20-Новый год",
+      "ai_label": true,
+      "reslot": "2026-12-14 17:00 -> 2026-12-18 21:00 (2026-12-14 showrunner: series #79 Surviving in Russia ep. 2 took 12-14 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; not 12-18 17:00, whose brief is the Olivier New Year fact (Countdown to Но́вый год), rule 12; 12-18 has only #43 Trial chat + #73 Karim situation; New Year topic stays before 12-31)"
     },
     {
       "at": "2026-12-19 11:00",
