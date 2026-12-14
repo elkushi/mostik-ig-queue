@@ -92,7 +92,7 @@
   {
    "at": "2026-12-15 21:00",
    "type": "reel",
-   "id": "reel-2f1ed1ef17",
+   "id": "reel-77786f6506",
    "story": true,
    "trial": null,
    "ai_label": true
@@ -304,6 +304,14 @@
    "story": false,
    "trial": null,
    "ai_label": false
+  },
+  {
+   "at": "2026-12-25 10:00",
+   "type": "reel",
+   "id": "reel-2f1ed1ef17",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true
   },
   {
    "at": "2026-12-25 11:00",

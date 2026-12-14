@@ -396,8 +396,9 @@
     },
     {
       "at": "2026-12-15 21:00",
-      "folder": "videos/40-прописи",
-      "ai_label": true
+      "folder": "videos/82-чтение B1",
+      "ai_label": true,
+      "note": "series Reading challenge B1 (brief cmo/briefs/done/2026-12-14-2100.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 9.0; showrunner 2026-12-14. Caption/end card promise B2 tomorrow: B2 is meant for 12-16 21:00 (now #35)"
     },
     {
       "at": "2026-12-15 23:00",
@@ -545,6 +546,13 @@
     {
       "at": "2026-12-24 11:00",
       "folder": "carousels/22-пожелания на 2027"
+    },
+    {
+      "at": "2026-12-25 10:00",
+      "folder": "videos/40-прописи",
+      "ai_label": true,
+      "trial": "SS_PERFORMANCE",
+      "reslot": "2026-12-15 21:00 -> 2026-12-25 10:00 Trial (2026-12-14 showrunner: series #82 Reading challenge B1 took 12-15 21:00; #40 is the old kinetic-type version, not allowed in normal slots (CMO 2026-12-05); its stick-man re-render is briefed for 12-22 21:00 (cmo/briefs/2026-12-22-2100.json, replaces: true). Trial slots 12-19 / 12-20 are briefed, 12-21 10:00 / 23:00 are kept as the fallback for #37; 12-25 10:00 is the first unbriefed Trial slot >= 3 days from 12-22. Rule 12 holds on 12-25 (no other Reel). PULL this entry (park at 2099-01-01 00:00) once the stick-man re-render of #40 is queued.)"
     },
     {
       "at": "2026-12-25 11:00",
