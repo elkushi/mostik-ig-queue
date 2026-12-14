@@ -390,9 +390,9 @@
     },
     {
       "at": "2026-12-15 17:00",
-      "folder": "videos/30-на здоровье",
+      "folder": "videos/81-цветы просто так",
       "ai_label": true,
-      "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12)"
+      "note": "series Surviving in Russia ep. 3 (brief cmo/briefs/done/2026-12-14-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 8.5; showrunner 2026-12-14"
     },
     {
       "at": "2026-12-15 21:00",
@@ -509,6 +509,12 @@
       "folder": "videos/72-ну да конечно",
       "ai_label": true,
       "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14"
+    },
+    {
+      "at": "2026-12-19 17:00",
+      "folder": "videos/30-на здоровье",
+      "ai_label": true,
+      "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-14 showrunner: series #81 Surviving in Russia ep. 3 took 12-15 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; nearest free normal slot; rule 12 holds on 12-19: only #72 da-net-navernoe (Say it like a Russian), #30 is a stick wrong-vs-right phrase Reel; the 12-19 17:00 Countdown brief (Ирония судьбы fact) needs another slot when it renders)"
     },
     {
       "at": "2026-12-20 11:00",
