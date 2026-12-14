@@ -7,7 +7,8 @@
    "id": "reel-198f0f8fe4",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-14 19:00",
@@ -15,7 +16,8 @@
    "id": "carousel-5fbe30741f",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-14 21:00",
@@ -23,7 +25,8 @@
    "id": "reel-98bf7e14fe",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-14 23:00",
@@ -31,7 +34,8 @@
    "id": "reel-792584fae1",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-15 10:00",
@@ -39,7 +43,8 @@
    "id": "reel-bb7cb5cac3",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-15 11:00",
@@ -47,7 +52,8 @@
    "id": "carousel-4eeb575a99",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-15 13:00",
@@ -55,7 +61,8 @@
    "id": "reel-e4af06b355",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-15 17:00",
@@ -63,7 +70,8 @@
    "id": "reel-935c44b302",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-15 21:00",
@@ -71,7 +79,8 @@
    "id": "reel-c5181e0a0c",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-15 23:00",
@@ -79,7 +88,8 @@
    "id": "reel-c65653c2e3",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-16 10:00",
@@ -87,7 +97,8 @@
    "id": "reel-1372ed9695",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-16 11:00",
@@ -95,7 +106,8 @@
    "id": "carousel-f974aaa133",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-16 13:00",
@@ -103,7 +115,8 @@
    "id": "reel-01a4c16a9e",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-16 17:00",
@@ -111,7 +124,8 @@
    "id": "reel-a5f338ede3",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-16 21:00",
@@ -119,7 +133,8 @@
    "id": "reel-f8416f64d9",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-16 23:00",
@@ -127,7 +142,8 @@
    "id": "reel-3d585322d4",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-17 10:00",
@@ -135,7 +151,8 @@
    "id": "reel-7e233837c6",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-17 11:00",
@@ -143,7 +160,8 @@
    "id": "carousel-ccef0f6665",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-17 17:00",
@@ -151,7 +169,8 @@
    "id": "reel-5a4055c239",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-18 10:00",
@@ -159,7 +178,8 @@
    "id": "reel-327a997f2b",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-18 11:00",
@@ -167,7 +187,8 @@
    "id": "carousel-c30f69268b",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-18 13:00",
@@ -175,7 +196,8 @@
    "id": "reel-713ec999ef",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-18 17:00",
@@ -183,7 +205,8 @@
    "id": "reel-2f90316362",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-18 23:00",
@@ -191,7 +214,8 @@
    "id": "reel-24ec31aa33",
    "story": false,
    "trial": "SS_PERFORMANCE",
-   "ai_label": true
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-19 11:00",
@@ -199,7 +223,8 @@
    "id": "carousel-965554aa8c",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-19 13:00",
@@ -207,7 +232,8 @@
    "id": "reel-09989d90a9",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-19 17:00",
@@ -215,7 +241,8 @@
    "id": "reel-1a2a76744b",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-20 11:00",
@@ -223,7 +250,8 @@
    "id": "carousel-3230f98972",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-20 13:00",
@@ -231,7 +259,8 @@
    "id": "reel-700f5a2498",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-20 17:00",
@@ -239,7 +268,8 @@
    "id": "reel-edace84385",
    "story": true,
    "trial": null,
-   "ai_label": true
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-21 11:00",
@@ -247,7 +277,8 @@
    "id": "carousel-ffa8bcd68d",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-22 11:00",
@@ -255,7 +286,8 @@
    "id": "carousel-702cae6152",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-23 11:00",
@@ -263,7 +295,8 @@
    "id": "carousel-443235bafa",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-24 11:00",
@@ -271,7 +304,8 @@
    "id": "carousel-22820c1d01",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-25 11:00",
@@ -279,7 +313,8 @@
    "id": "carousel-d2ed584527",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   },
   {
    "at": "2026-12-26 11:00",
@@ -287,7 +322,8 @@
    "id": "carousel-ff443e61d4",
    "story": false,
    "trial": null,
-   "ai_label": false
+   "ai_label": false,
+   "grid": false
   }
  ]
 }
