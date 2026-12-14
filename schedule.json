@@ -362,8 +362,9 @@
     },
     {
       "at": "2026-12-14 21:00",
-      "folder": "videos/37-дело пять уровней",
-      "ai_label": true
+      "folder": "videos/80-чтение A2",
+      "ai_label": true,
+      "note": "series Reading challenge A2 (brief cmo/briefs/done/2026-12-13-2100.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14"
     },
     {
       "at": "2026-12-14 23:00",
@@ -490,6 +491,13 @@
       "folder": "videos/20-Новый год",
       "ai_label": true,
       "reslot": "2026-12-14 17:00 -> 2026-12-18 21:00 (2026-12-14 showrunner: series #79 Surviving in Russia ep. 2 took 12-14 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; not 12-18 17:00, whose brief is the Olivier New Year fact (Countdown to Но́вый год), rule 12; 12-18 has only #43 Trial chat + #73 Karim situation; New Year topic stays before 12-31)"
+    },
+    {
+      "at": "2026-12-18 23:00",
+      "folder": "videos/37-дело пять уровней",
+      "ai_label": true,
+      "trial": "SS_PERFORMANCE",
+      "reslot": "2026-12-14 21:00 -> 2026-12-18 23:00 Trial (2026-12-14 showrunner: series #80 Reading challenge A2 took 12-14 21:00; #37 is the old kinetic-type version, not allowed in normal slots (CMO 2026-12-05), stick-man re-render briefed for 12-21. Rule 12 holds on 12-18: #43 chat Trial, #73 situation, #20 tradition, no other five-levels / kinetic Reel. Filler: brief cmo/briefs/2026-12-18-2300.json (e3-kit Did you know, two blues) takes this slot back once it passes, then #37 moves to the next free Trial slot)"
     },
     {
       "at": "2026-12-19 11:00",
