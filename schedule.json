@@ -333,36 +333,40 @@
       "ai_label": true
     },
     {
-      "at": "2026-12-14 17:00",
+      "at": "2026-12-15 17:00",
       "folder": "videos/79-к чаю",
       "ai_label": true,
-      "note": "series Surviving in Russia ep. 2 (brief cmo/briefs/done/2026-12-13-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14"
+      "note": "series Surviving in Russia ep. 2 (brief cmo/briefs/done/2026-12-13-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14",
+      "reslot": "2026-12-14 17:00 -> 2026-12-15 17:00 (2026-12-15 publisher, by hand: failed 12-14 17:00 (OAuth 190 checkpoint); Surviving in Russia ep. 2 back in front of ep. 3)"
     },
     {
-      "at": "2026-12-14 19:00",
+      "at": "2026-12-27 11:00",
       "folder": "carousels/41-корпоратив чат",
       "ai_label": false,
-      "experiment": "E6"
+      "experiment": "E6",
+      "reslot": "2026-12-14 19:00 -> 2026-12-27 11:00 (2026-12-15 publisher, by hand: failed 12-14 19:00 (OAuth 190); carousels 1/day at 11:00, first empty slot)"
     },
     {
-      "at": "2026-12-14 21:00",
+      "at": "2026-12-23 13:00",
       "folder": "videos/72-ну да конечно",
       "ai_label": true,
       "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14",
-      "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0)"
+      "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0); 2026-12-14 21:00 -> 2026-12-23 13:00 (2026-12-15 publisher, by hand: failed 12-14 21:00 (OAuth 190); first normal slot not claimed by a brief / meme slot that keeps 2 normal Reels a day; not on 12-24 next to the «Да ну!» Say-it brief)"
     },
     {
-      "at": "2026-12-14 23:00",
+      "at": "2026-12-21 10:00",
       "folder": "videos/60-выходите pixel",
       "trial": "SS_PERFORMANCE",
       "ai_label": true,
-      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14"
+      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
+      "reslot": "2026-12-14 23:00 -> 2026-12-21 10:00 (2026-12-15 publisher, by hand: failed 12-14 23:00 (OAuth 190); first Trial slot without a brief (12-17 23:00, 12-19/12-20 briefed))"
     },
     {
-      "at": "2026-12-15 10:00",
+      "at": "2026-12-22 10:00",
       "folder": "videos/59-девушка comic",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "reslot": "2026-12-15 10:00 -> 2026-12-22 10:00 (2026-12-15 publisher, by hand: failed 12-15 10:00 (OAuth 190); next Trial slot without a brief, 1 Trial a day)"
     },
     {
       "at": "2026-12-15 11:00",
@@ -376,10 +380,11 @@
       "reslot": "2026-12-14 13:00 -> 2026-12-15 13:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 13:00 (OAuth 190); Part 2 must post before Part 3 #83)"
     },
     {
-      "at": "2026-12-15 17:00",
+      "at": "2026-12-16 17:00",
       "folder": "videos/81-цветы просто так",
       "ai_label": true,
-      "note": "series Surviving in Russia ep. 3 (brief cmo/briefs/done/2026-12-14-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 8.5; showrunner 2026-12-14"
+      "note": "series Surviving in Russia ep. 3 (brief cmo/briefs/done/2026-12-14-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 8.5; showrunner 2026-12-14",
+      "reslot": "2026-12-15 17:00 -> 2026-12-16 17:00 (2026-12-15 publisher, by hand: pushed by #79 to keep episode order (ep. 3 after ep. 2); ep. 4 #84 (ungated) and the ep. 5 brief 2026-12-16-1700 go after it)"
     },
     {
       "at": "2026-12-15 21:00",
@@ -413,9 +418,10 @@
       "reslot": "2026-12-15 13:00 -> 2026-12-16 13:00 (2026-12-14 CMO engagement fix (publisher): pushed by #77 to keep episode order (Part 3 after Part 2))"
     },
     {
-      "at": "2026-12-16 17:00",
+      "at": "2026-12-22 13:00",
       "folder": "videos/42-с наступающим",
-      "ai_label": true
+      "ai_label": true,
+      "reslot": "2026-12-16 17:00 -> 2026-12-22 13:00 (2026-12-15 publisher, by hand: pushed by #81; New Year phrase, stays before 12-31; 12-22 has 2 normal Reels with the 21:00 прописи brief (3-a-day cap))"
     },
     {
       "at": "2026-12-16 21:00",
