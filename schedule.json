@@ -265,10 +265,12 @@
       "experiment": "E6"
     },
     {
-      "at": "2026-12-12 13:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/74-слова из арабского",
       "ai_label": true,
-      "series": "Words from your language 1/6"
+      "series": "Words from your language 1/6",
+      "was_at": "2026-12-12 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
     },
     {
       "at": "2026-12-12 17:00",
@@ -373,11 +375,13 @@
       "folder": "carousels/25-не ври"
     },
     {
-      "at": "2026-12-15 13:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/77-слова из хинди",
       "ai_label": true,
       "note": "series Words from your language ep. 2 (brief cmo/briefs/done/2026-12-13-1300.json); post-qa PASS 2026-12-14, motion PASS 9.0",
-      "reslot": "2026-12-14 13:00 -> 2026-12-15 13:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 13:00 (OAuth 190); Part 2 must post before Part 3 #83)"
+      "reslot": "2026-12-14 13:00 -> 2026-12-15 13:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 13:00 (OAuth 190); Part 2 must post before Part 3 #83)",
+      "was_at": "2026-12-15 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
     },
     {
       "at": "2026-12-16 17:00",
@@ -411,11 +415,13 @@
       "folder": "carousels/28-в россии"
     },
     {
-      "at": "2026-12-16 13:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/83-слова из тюркских",
       "ai_label": true,
       "note": "series Words from your language ep. 3 (brief cmo/briefs/done/2026-12-14-1300.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 9.5; showrunner 2026-12-14 night",
-      "reslot": "2026-12-15 13:00 -> 2026-12-16 13:00 (2026-12-14 CMO engagement fix (publisher): pushed by #77 to keep episode order (Part 3 after Part 2))"
+      "reslot": "2026-12-15 13:00 -> 2026-12-16 13:00 (2026-12-14 CMO engagement fix (publisher): pushed by #77 to keep episode order (Part 3 after Part 2))",
+      "was_at": "2026-12-16 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
     },
     {
       "at": "2026-12-22 13:00",
