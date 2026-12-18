@@ -529,5 +529,10 @@
   "status": "error",
   "error": "HTTP 400 POST https://graph.facebook.com/v21.0/17841478414645508/media → OAuthException 190: You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
   "at": "2026-12-18 17:00"
+ },
+ "2026-12-18 23:00|reel-24ec31aa33|reel": {
+  "status": "error",
+  "error": "HTTP 400 POST https://graph.facebook.com/v21.0/17841478414645508/media → OAuthException 190: You cannot access the app till you log in to www.facebook.com and follow the instructions given.",
+  "at": "2026-12-18 23:00"
  }
 }
