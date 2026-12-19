@@ -691,6 +691,27 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
+    },
+    {
+      "at": "2026-12-27 17:00",
+      "folder": "videos/86-желание",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 reserved 12-29 17:00 and 12-30 17:00 (consecutive days). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-27 21:00",
+      "folder": "videos/87-мем заливная рыба",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-28 17:00",
+      "folder": "videos/88-салат",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 reserved 12-29 17:00 and 12-30 17:00. Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
     }
   ]
 }
