@@ -67,14 +67,6 @@
       "hold": "gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version"
     },
     {
-      "at": "2099-01-01 00:00",
-      "folder": "videos/15-не свисти",
-      "ai_label": true,
-      "hold": "RETIRED 2026-12-17 (publisher, showrunner order): replaced by #85 не свисти дома (Surviving in Russia ep. 5, same phrase); never post; media kept. Was: gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version",
-      "was_at": "2026-12-06 13:00",
-      "retired": true
-    },
-    {
       "at": "2026-12-06 15:00",
       "folder": "carousels/1-начни здесь"
     },
@@ -267,14 +259,6 @@
       "experiment": "E6"
     },
     {
-      "at": "2099-01-01 00:00",
-      "folder": "videos/74-слова из арабского",
-      "ai_label": true,
-      "series": "Words from your language 1/6",
-      "was_at": "2026-12-12 13:00",
-      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
-    },
-    {
       "at": "2026-12-12 17:00",
       "folder": "videos/75-тапочки у двери",
       "ai_label": true,
@@ -335,137 +319,6 @@
       "folder": "videos/56-выходите comic",
       "trial": "SS_PERFORMANCE",
       "ai_label": true
-    },
-    {
-      "at": "2026-12-19 17:00",
-      "folder": "videos/79-к чаю",
-      "ai_label": true,
-      "note": "series Surviving in Russia ep. 2 (brief cmo/briefs/done/2026-12-13-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14",
-      "reslot": "2026-12-14 17:00 -> 2026-12-15 17:00 (2026-12-15 publisher, by hand: failed 12-14 17:00 (OAuth 190 checkpoint); Surviving in Russia ep. 2 back in front of ep. 3); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 17:00 (OAuth 190 checkpoint); Surviving ep. 2 at the series 17:00 slot, first day without a Karim situation (#69 12-17, #73 12-18); displaces placeholder #30; brief 2026-12-19-1700 (Ирония судьбы) needs a new date before 12-31)"
-    },
-    {
-      "at": "2026-12-27 11:00",
-      "folder": "carousels/41-корпоратив чат",
-      "ai_label": false,
-      "experiment": "E6",
-      "reslot": "2026-12-14 19:00 -> 2026-12-27 11:00 (2026-12-15 publisher, by hand: failed 12-14 19:00 (OAuth 190); carousels 1/day at 11:00, first empty slot)"
-    },
-    {
-      "at": "2026-12-23 13:00",
-      "folder": "videos/72-ну да конечно",
-      "ai_label": true,
-      "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14",
-      "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0); 2026-12-14 21:00 -> 2026-12-23 13:00 (2026-12-15 publisher, by hand: failed 12-14 21:00 (OAuth 190); first normal slot not claimed by a brief / meme slot that keeps 2 normal Reels a day; not on 12-24 next to the «Да ну!» Say-it brief)",
-      "grid": true
-    },
-    {
-      "at": "2026-12-21 10:00",
-      "folder": "videos/60-выходите pixel",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
-      "reslot": "2026-12-14 23:00 -> 2026-12-21 10:00 (2026-12-15 publisher, by hand: failed 12-14 23:00 (OAuth 190); first Trial slot without a brief (12-17 23:00, 12-19/12-20 briefed))"
-    },
-    {
-      "at": "2026-12-22 10:00",
-      "folder": "videos/59-девушка comic",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "reslot": "2026-12-15 10:00 -> 2026-12-22 10:00 (2026-12-15 publisher, by hand: failed 12-15 10:00 (OAuth 190); next Trial slot without a brief, 1 Trial a day)"
-    },
-    {
-      "at": "2026-12-28 11:00",
-      "folder": "carousels/25-не ври",
-      "reslot": "2026-12-15 11:00 -> 2026-12-28 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 11:00 (OAuth 190 checkpoint); first empty carousel slot, 1 a day at 11:00)"
-    },
-    {
-      "at": "2099-01-01 00:00",
-      "folder": "videos/77-слова из хинди",
-      "ai_label": true,
-      "note": "series Words from your language ep. 2 (brief cmo/briefs/done/2026-12-13-1300.json); post-qa PASS 2026-12-14, motion PASS 9.0",
-      "reslot": "2026-12-14 13:00 -> 2026-12-15 13:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 13:00 (OAuth 190); Part 2 must post before Part 3 #83)",
-      "was_at": "2026-12-15 13:00",
-      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
-    },
-    {
-      "at": "2026-12-20 17:00",
-      "folder": "videos/81-цветы просто так",
-      "ai_label": true,
-      "note": "series Surviving in Russia ep. 3 (brief cmo/briefs/done/2026-12-14-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 8.5; showrunner 2026-12-14",
-      "reslot": "2026-12-15 17:00 -> 2026-12-16 17:00 (2026-12-15 publisher, by hand: pushed by #79 to keep episode order (ep. 3 after ep. 2); ep. 4 #84 (ungated) and the ep. 5 brief 2026-12-16-1700 go after it); 2026-12-16 17:00 -> 2026-12-20 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 17:00 (OAuth 190 checkpoint); Surviving ep. 3 the day after ep. 2; displaces placeholder #31; brief 2026-12-20-1700 (Peter I New Year) needs a new date before 12-31)",
-      "grid": true
-    },
-    {
-      "at": "2026-12-21 17:00",
-      "folder": "videos/84-улыбка без причины",
-      "ai_label": true,
-      "note": "series Surviving in Russia ep. 4 (brief cmo/briefs/done/2026-12-15-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 8.5; publisher 2026-12-17 night: the day after ep. 3 #81, own day, no other Karim situation on 12-21 (rule 12: only T #60 + the 21:00 re-render-37 brief); brief 2026-12-21-1700 (11 time zones fact) needs a new date before 12-31",
-      "grid": true
-    },
-    {
-      "at": "2026-12-22 17:00",
-      "folder": "videos/85-не свисти дома",
-      "ai_label": true,
-      "note": "series Surviving in Russia ep. 5 (brief cmo/briefs/done/2026-12-16-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 9.0; publisher 2026-12-17 night: the day after ep. 4 #84 (its caption promises the next rule tomorrow); no other Karim situation on 12-22 (T #59, 21:00 прописи brief); replaces retired #15 не свисти",
-      "grid": true
-    },
-    {
-      "at": "2026-12-25 13:00",
-      "folder": "videos/78-ладно",
-      "ai_label": true,
-      "note": "series Say it like a Russian (brief cmo/briefs/done/2026-12-11-1300.json); post-qa PASS, motion PASS 8.0; showrunner 2026-12-14",
-      "reslot": "2026-12-21 13:00 -> 2026-12-15 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #82; post-qa + motion PASS 8.0); 2026-12-15 21:00 -> 2026-12-26 13:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 21:00 (OAuth 190 checkpoint); Say it like a Russian, not on 12-23 (#72) or 12-24 («Да ну!» brief), off the Karim situation days) ; 2026-12-26 13:00 -> 2026-12-25 13:00 (2026-12-19 showrunner: Part 2 must post before Part 3 #92 on 12-26 21:00; swapped with #30)",
-      "grid": true
-    },
-    {
-      "at": "2026-12-23 10:00",
-      "folder": "videos/57-выходите notebook",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
-      "reslot": "2026-12-15 23:00 -> 2026-12-23 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 23:00 (OAuth 190 checkpoint); first Trial day without a Trial or a Trial brief (1 Trial a day))"
-    },
-    {
-      "at": "2026-12-24 10:00",
-      "folder": "videos/62-девушка notebook",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "reslot": "2026-12-16 10:00 -> 2026-12-24 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 10:00 (OAuth 190 checkpoint); next free Trial day)"
-    },
-    {
-      "at": "2026-12-29 11:00",
-      "folder": "carousels/28-в россии",
-      "reslot": "2026-12-16 11:00 -> 2026-12-29 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 11:00 (OAuth 190 checkpoint); next empty carousel slot)"
-    },
-    {
-      "at": "2099-01-01 00:00",
-      "folder": "videos/83-слова из тюркских",
-      "ai_label": true,
-      "note": "series Words from your language ep. 3 (brief cmo/briefs/done/2026-12-14-1300.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 9.5; showrunner 2026-12-14 night",
-      "reslot": "2026-12-15 13:00 -> 2026-12-16 13:00 (2026-12-14 CMO engagement fix (publisher): pushed by #77 to keep episode order (Part 3 after Part 2))",
-      "was_at": "2026-12-16 13:00",
-      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
-    },
-    {
-      "at": "2026-12-26 17:00",
-      "folder": "videos/42-с наступающим",
-      "ai_label": true,
-      "reslot": "2026-12-16 17:00 -> 2026-12-22 13:00 (2026-12-15 publisher, by hand: pushed by #81; New Year phrase, stays before 12-31; 12-22 has 2 normal Reels with the 21:00 прописи brief (3-a-day cap)); 2026-12-22 13:00 -> 2026-12-26 17:00 (2026-12-17 publisher, night run for showrunner, by hand: 12-22 now holds Surviving ep. 5 #85 + the 21:00 прописи brief (2-normal cap); New Year phrase stays before 12-31)",
-      "grid": true
-    },
-    {
-      "at": "2026-12-25 17:00",
-      "folder": "videos/35-Карим эпизод 3 ешь",
-      "ai_label": true,
-      "reslot": "2026-12-14 13:00 -> 2026-12-16 21:00 (2026-12-14 publisher: series #77 Words from your language ep. 2 took 12-14 13:00 per CMO 2026-12-10; 12-17 13:00 / 12-18 17:00 / 21:00 skipped: Karim situations #69 (12-17) and #73 (12-18) are there, rule 12; no other situation Reel on 12-16); 2026-12-16 21:00 -> 2026-12-25 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 21:00 (OAuth 190 checkpoint); Karim situation, so its own day away from #69/#73/#79/#81/#84/#85 (rule 12); 12-23 / 12-24 full under the cap)",
-      "grid": true
-    },
-    {
-      "at": "2026-12-25 10:00",
-      "folder": "videos/65-выходите papercut",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "reslot": "2026-12-16 23:00 -> 2026-12-25 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 23:00 (OAuth 190 checkpoint); next free Trial day (ex-#40 slot, #40 parked); not on 12-23 with #57 (same выходите script))"
     },
     {
       "at": "2026-12-17 10:00",
@@ -529,11 +382,11 @@
       "reslot": "2026-12-14 17:00 -> 2026-12-18 21:00 (2026-12-14 showrunner: series #79 Surviving in Russia ep. 2 took 12-14 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; not 12-18 17:00, whose brief is the Olivier New Year fact (Countdown to Но́вый год), rule 12; 12-18 has only #43 Trial chat + #73 Karim situation; New Year topic stays before 12-31); 2026-12-18 21:00 -> 2026-12-19 13:00 (2026-12-14 CMO engagement fix (publisher): 12-18 21:00 reserved for the meme Reel; New Year topic before 12-31; placeholder until brief 2026-12-19-1300 passes)"
     },
     {
-      "at": "2026-12-30 13:00",
-      "folder": "videos/30-на здоровье",
+      "at": "2026-12-19 17:00",
+      "folder": "videos/79-к чаю",
       "ai_label": true,
-      "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-14 showrunner: series #81 Surviving in Russia ep. 3 took 12-15 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; nearest free normal slot; rule 12 holds on 12-19: only #72 da-net-navernoe (Say it like a Russian), #30 is a stick wrong-vs-right phrase Reel; the 12-19 17:00 Countdown brief (Ирония судьбы fact) needs another slot when it renders); 2026-12-19 17:00 -> 2026-12-25 13:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 2 #79 (series rule); first normal slot under the 2-normal cap not claimed by a brief / meme; not on 12-26 next to #42 (same phrase-explainer structure, rule 12)) ; 2026-12-25 13:00 -> 2026-12-30 13:00 (2026-12-19 showrunner: Part 2 #78 took 12-25 13:00; 12-26 13:00 would put #30 beside #42, same phrase-explainer structure, rule 12; 12-30 has only #90 and no phrase-explainer; empty 12-26 13:00 is under the 2-normal cap)",
-      "grid": true
+      "note": "series Surviving in Russia ep. 2 (brief cmo/briefs/done/2026-12-13-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-14), motion PASS 9.0; showrunner 2026-12-14",
+      "reslot": "2026-12-14 17:00 -> 2026-12-15 17:00 (2026-12-15 publisher, by hand: failed 12-14 17:00 (OAuth 190 checkpoint); Surviving in Russia ep. 2 back in front of ep. 3); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 17:00 (OAuth 190 checkpoint); Surviving ep. 2 at the series 17:00 slot, first day without a Karim situation (#69 12-17, #73 12-18); displaces placeholder #30; brief 2026-12-19-1700 (Ирония судьбы) needs a new date before 12-31)"
     },
     {
       "at": "2026-12-20 11:00",
@@ -550,19 +403,64 @@
       "grid": true
     },
     {
-      "at": "2026-12-24 17:00",
-      "folder": "videos/31-Снегурочка",
+      "at": "2026-12-20 17:00",
+      "folder": "videos/81-цветы просто так",
       "ai_label": true,
-      "reslot": "2026-12-12 21:00 -> 2026-12-17 21:00 (2026-12-11 publisher: series #76 Reading challenge A1 took 12-12 21:00 per CMO 2026-12-10; New Year topic kept before 12-31; not 12-16 next to #42 (both Russia in 30 seconds), and 12-17 21:00 is a normal slot no series will claim); 2026-12-17 21:00 -> 2026-12-20 17:00 (2026-12-14 CMO engagement fix (publisher): 12-17 21:00 reserved for the meme Reel; New Year topic before 12-31; placeholder until brief 2026-12-20-1700 passes); 2026-12-20 17:00 -> 2026-12-24 17:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 3 #81 (series rule); New Year topic stays before 12-31; 12-24 = brief 13:00 «Да ну!» + this)",
+      "note": "series Surviving in Russia ep. 3 (brief cmo/briefs/done/2026-12-14-1700.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 8.5; showrunner 2026-12-14",
+      "reslot": "2026-12-15 17:00 -> 2026-12-16 17:00 (2026-12-15 publisher, by hand: pushed by #79 to keep episode order (ep. 3 after ep. 2); ep. 4 #84 (ungated) and the ep. 5 brief 2026-12-16-1700 go after it); 2026-12-16 17:00 -> 2026-12-20 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 17:00 (OAuth 190 checkpoint); Surviving ep. 3 the day after ep. 2; displaces placeholder #31; brief 2026-12-20-1700 (Peter I New Year) needs a new date before 12-31)",
       "grid": true
+    },
+    {
+      "at": "2026-12-21 10:00",
+      "folder": "videos/60-выходите pixel",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
+      "reslot": "2026-12-14 23:00 -> 2026-12-21 10:00 (2026-12-15 publisher, by hand: failed 12-14 23:00 (OAuth 190); first Trial slot without a brief (12-17 23:00, 12-19/12-20 briefed))"
     },
     {
       "at": "2026-12-21 11:00",
       "folder": "carousels/19-новогодний стол"
     },
     {
+      "at": "2026-12-21 17:00",
+      "folder": "videos/84-улыбка без причины",
+      "ai_label": true,
+      "note": "series Surviving in Russia ep. 4 (brief cmo/briefs/done/2026-12-15-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 8.5; publisher 2026-12-17 night: the day after ep. 3 #81, own day, no other Karim situation on 12-21 (rule 12: only T #60 + the 21:00 re-render-37 brief); brief 2026-12-21-1700 (11 time zones fact) needs a new date before 12-31",
+      "grid": true
+    },
+    {
+      "at": "2026-12-22 10:00",
+      "folder": "videos/59-девушка comic",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "reslot": "2026-12-15 10:00 -> 2026-12-22 10:00 (2026-12-15 publisher, by hand: failed 12-15 10:00 (OAuth 190); next Trial slot without a brief, 1 Trial a day)"
+    },
+    {
       "at": "2026-12-22 11:00",
       "folder": "carousels/20-с новым годом"
+    },
+    {
+      "at": "2026-12-22 17:00",
+      "folder": "videos/85-не свисти дома",
+      "ai_label": true,
+      "note": "series Surviving in Russia ep. 5 (brief cmo/briefs/done/2026-12-16-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 9.0; publisher 2026-12-17 night: the day after ep. 4 #84 (its caption promises the next rule tomorrow); no other Karim situation on 12-22 (T #59, 21:00 прописи brief); replaces retired #15 не свисти",
+      "grid": true
+    },
+    {
+      "at": "2026-12-22 21:00",
+      "folder": "videos/95-полночь",
+      "ai_label": true,
+      "note": "Did you know: New Year 11 times (brief cmo/briefs/done/2026-12-21-1700.json); motion PASS 8.0, post-qa PASS; must post before 12-31. Took the planned slot of brief 2026-12-22-2100 (прописи re-render, not rendered): showrunner re-slots that one. showrunner 2026-12-19",
+      "grid": true
+    },
+    {
+      "at": "2026-12-23 10:00",
+      "folder": "videos/57-выходите notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
+      "reslot": "2026-12-15 23:00 -> 2026-12-23 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 23:00 (OAuth 190 checkpoint); first Trial day without a Trial or a Trial brief (1 Trial a day))"
     },
     {
       "at": "2026-12-23 11:00",
@@ -570,8 +468,37 @@
       "ai_label": false
     },
     {
+      "at": "2026-12-23 13:00",
+      "folder": "videos/72-ну да конечно",
+      "ai_label": true,
+      "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14",
+      "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0); 2026-12-14 21:00 -> 2026-12-23 13:00 (2026-12-15 publisher, by hand: failed 12-14 21:00 (OAuth 190); first normal slot not claimed by a brief / meme slot that keeps 2 normal Reels a day; not on 12-24 next to the «Да ну!» Say-it brief)",
+      "grid": true
+    },
+    {
+      "at": "2026-12-24 10:00",
+      "folder": "videos/62-девушка notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "reslot": "2026-12-16 10:00 -> 2026-12-24 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 10:00 (OAuth 190 checkpoint); next free Trial day)"
+    },
+    {
       "at": "2026-12-24 11:00",
       "folder": "carousels/22-пожелания на 2027"
+    },
+    {
+      "at": "2026-12-24 17:00",
+      "folder": "videos/31-Снегурочка",
+      "ai_label": true,
+      "reslot": "2026-12-12 21:00 -> 2026-12-17 21:00 (2026-12-11 publisher: series #76 Reading challenge A1 took 12-12 21:00 per CMO 2026-12-10; New Year topic kept before 12-31; not 12-16 next to #42 (both Russia in 30 seconds), and 12-17 21:00 is a normal slot no series will claim); 2026-12-17 21:00 -> 2026-12-20 17:00 (2026-12-14 CMO engagement fix (publisher): 12-17 21:00 reserved for the meme Reel; New Year topic before 12-31; placeholder until brief 2026-12-20-1700 passes); 2026-12-20 17:00 -> 2026-12-24 17:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 3 #81 (series rule); New Year topic stays before 12-31; 12-24 = brief 13:00 «Да ну!» + this)",
+      "grid": true
+    },
+    {
+      "at": "2026-12-25 10:00",
+      "folder": "videos/65-выходите papercut",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "reslot": "2026-12-16 23:00 -> 2026-12-25 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 23:00 (OAuth 190 checkpoint); next free Trial day (ex-#40 slot, #40 parked); not on 12-23 with #57 (same выходите script))"
     },
     {
       "at": "2026-12-25 11:00",
@@ -579,9 +506,152 @@
       "ai_label": false
     },
     {
+      "at": "2026-12-25 13:00",
+      "folder": "videos/78-ладно",
+      "ai_label": true,
+      "note": "series Say it like a Russian (brief cmo/briefs/done/2026-12-11-1300.json); post-qa PASS, motion PASS 8.0; showrunner 2026-12-14",
+      "reslot": "2026-12-21 13:00 -> 2026-12-15 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #82; post-qa + motion PASS 8.0); 2026-12-15 21:00 -> 2026-12-26 13:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 21:00 (OAuth 190 checkpoint); Say it like a Russian, not on 12-23 (#72) or 12-24 («Да ну!» brief), off the Karim situation days) ; 2026-12-26 13:00 -> 2026-12-25 13:00 (2026-12-19 showrunner: Part 2 must post before Part 3 #92 on 12-26 21:00; swapped with #30)",
+      "grid": true
+    },
+    {
+      "at": "2026-12-25 17:00",
+      "folder": "videos/35-Карим эпизод 3 ешь",
+      "ai_label": true,
+      "reslot": "2026-12-14 13:00 -> 2026-12-16 21:00 (2026-12-14 publisher: series #77 Words from your language ep. 2 took 12-14 13:00 per CMO 2026-12-10; 12-17 13:00 / 12-18 17:00 / 21:00 skipped: Karim situations #69 (12-17) and #73 (12-18) are there, rule 12; no other situation Reel on 12-16); 2026-12-16 21:00 -> 2026-12-25 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 21:00 (OAuth 190 checkpoint); Karim situation, so its own day away from #69/#73/#79/#81/#84/#85 (rule 12); 12-23 / 12-24 full under the cap)",
+      "grid": true
+    },
+    {
       "at": "2026-12-26 11:00",
       "folder": "carousels/26-я наелся",
       "reslot": "2026-12-14 11:00 -> 2026-12-26 11:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 11:00 (OAuth 190); first free carousel slot, 1 a day)"
+    },
+    {
+      "at": "2026-12-26 17:00",
+      "folder": "videos/42-с наступающим",
+      "ai_label": true,
+      "reslot": "2026-12-16 17:00 -> 2026-12-22 13:00 (2026-12-15 publisher, by hand: pushed by #81; New Year phrase, stays before 12-31; 12-22 has 2 normal Reels with the 21:00 прописи brief (3-a-day cap)); 2026-12-22 13:00 -> 2026-12-26 17:00 (2026-12-17 publisher, night run for showrunner, by hand: 12-22 now holds Surviving ep. 5 #85 + the 21:00 прописи brief (2-normal cap); New Year phrase stays before 12-31)",
+      "grid": true
+    },
+    {
+      "at": "2026-12-26 21:00",
+      "folder": "videos/92-ещё",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Say it like a Russian Part 3 (brief done/2026-12-18-1300.json); motion PASS 8.0, post-qa PASS. Part 2 #78 moved to 12-25 13:00 so it posts first. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-27 11:00",
+      "folder": "carousels/41-корпоратив чат",
+      "ai_label": false,
+      "experiment": "E6",
+      "reslot": "2026-12-14 19:00 -> 2026-12-27 11:00 (2026-12-15 publisher, by hand: failed 12-14 19:00 (OAuth 190); carousels 1/day at 11:00, first empty slot)"
+    },
+    {
+      "at": "2026-12-27 17:00",
+      "folder": "videos/86-желание",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-27 21:00",
+      "folder": "videos/87-мем заливная рыба",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-28 11:00",
+      "folder": "carousels/25-не ври",
+      "reslot": "2026-12-15 11:00 -> 2026-12-28 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 11:00 (OAuth 190 checkpoint); first empty carousel slot, 1 a day at 11:00)"
+    },
+    {
+      "at": "2026-12-28 17:00",
+      "folder": "videos/88-салат",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-28 21:00",
+      "folder": "videos/91-мем ну погоди",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Russian Memes Explained ep. 2 (brief done/2026-12-18-2100.json); motion PASS 7.0, post-qa PASS. End line promises next meme tomorrow: ep. 3 reserved 12-29 21:00 (brief 2026-12-19-2100). showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-29 11:00",
+      "folder": "carousels/28-в россии",
+      "reslot": "2026-12-16 11:00 -> 2026-12-29 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 11:00 (OAuth 190 checkpoint); next empty carousel slot)"
+    },
+    {
+      "at": "2026-12-29 13:00",
+      "folder": "videos/94-водить за нос",
+      "ai_label": true,
+      "note": "series Say it like a Russian (brief cmo/briefs/done/2026-12-20-1300.json); motion PASS 7.5, post-qa PASS. Carousel 35-водить за нос must stay >= 2 days from 12-29. showrunner 2026-12-19",
+      "grid": true
+    },
+    {
+      "at": "2026-12-29 17:00",
+      "folder": "videos/89-судьба",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-29 21:00",
+      "folder": "videos/93-мем можно а зачем",
+      "ai_label": true,
+      "note": "series Russian Memes Explained ep. 3 (brief cmo/briefs/done/2026-12-19-2100.json); motion PASS 7.0, post-qa PASS. showrunner 2026-12-19",
+      "grid": true
+    },
+    {
+      "at": "2026-12-30 13:00",
+      "folder": "videos/30-на здоровье",
+      "ai_label": true,
+      "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-14 showrunner: series #81 Surviving in Russia ep. 3 took 12-15 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; nearest free normal slot; rule 12 holds on 12-19: only #72 da-net-navernoe (Say it like a Russian), #30 is a stick wrong-vs-right phrase Reel; the 12-19 17:00 Countdown brief (Ирония судьбы fact) needs another slot when it renders); 2026-12-19 17:00 -> 2026-12-25 13:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 2 #79 (series rule); first normal slot under the 2-normal cap not claimed by a brief / meme; not on 12-26 next to #42 (same phrase-explainer structure, rule 12)) ; 2026-12-25 13:00 -> 2026-12-30 13:00 (2026-12-19 showrunner: Part 2 #78 took 12-25 13:00; 12-26 13:00 would put #30 beside #42, same phrase-explainer structure, rule 12; 12-30 has only #90 and no phrase-explainer; empty 12-26 13:00 is under the 2-normal cap)",
+      "grid": true
+    },
+    {
+      "at": "2026-12-30 17:00",
+      "folder": "videos/90-январь",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/15-не свисти",
+      "ai_label": true,
+      "hold": "RETIRED 2026-12-17 (publisher, showrunner order): replaced by #85 не свисти дома (Surviving in Russia ep. 5, same phrase); never post; media kept. Was: gate FIX 2026-12-05 (qa/2026-12-05.md, motion/2026-12-05.md); slot kept for the repaired version",
+      "was_at": "2026-12-06 13:00",
+      "retired": true
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/74-слова из арабского",
+      "ai_label": true,
+      "series": "Words from your language 1/6",
+      "was_at": "2026-12-12 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/77-слова из хинди",
+      "ai_label": true,
+      "note": "series Words from your language ep. 2 (brief cmo/briefs/done/2026-12-13-1300.json); post-qa PASS 2026-12-14, motion PASS 9.0",
+      "reslot": "2026-12-14 13:00 -> 2026-12-15 13:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 13:00 (OAuth 190); Part 2 must post before Part 3 #83)",
+      "was_at": "2026-12-15 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/83-слова из тюркских",
+      "ai_label": true,
+      "note": "series Words from your language ep. 3 (brief cmo/briefs/done/2026-12-14-1300.json); post-qa PASS 2026-12-14 (rule 12 holds on 12-15), motion PASS 9.5; showrunner 2026-12-14 night",
+      "reslot": "2026-12-15 13:00 -> 2026-12-16 13:00 (2026-12-14 CMO engagement fix (publisher): pushed by #77 to keep episode order (Part 3 after Part 2))",
+      "was_at": "2026-12-16 13:00",
+      "hold": "HARD: VIDEO-RULES 18 (Moustafa 2026-12-15: no language except English and Russian in any video); series Words from your language cancelled"
     },
     {
       "at": "2099-01-01 00:00",
@@ -701,55 +771,6 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
-    },
-    {
-      "at": "2026-12-27 17:00",
-      "folder": "videos/86-желание",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-27 21:00",
-      "folder": "videos/87-мем заливная рыба",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-28 17:00",
-      "folder": "videos/88-салат",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-29 17:00",
-      "folder": "videos/89-судьба",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-30 17:00",
-      "folder": "videos/90-январь",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-28 21:00",
-      "folder": "videos/91-мем ну погоди",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Russian Memes Explained ep. 2 (brief done/2026-12-18-2100.json); motion PASS 7.0, post-qa PASS. End line promises next meme tomorrow: ep. 3 reserved 12-29 21:00 (brief 2026-12-19-2100). If ep. 3 isn't PASS by 12-27, hold this and tell the showrunner. showrunner 2026-12-19"
-    },
-    {
-      "at": "2026-12-26 21:00",
-      "folder": "videos/92-ещё",
-      "ai_label": true,
-      "grid": true,
-      "note": "series Say it like a Russian Part 3 (brief done/2026-12-18-1300.json); motion PASS 8.0, post-qa PASS. Part 2 #78 moved to 12-25 13:00 so it posts first. showrunner 2026-12-19"
     }
   ]
 }
