@@ -455,6 +455,13 @@
       "folder": "carousels/20-с новым годом"
     },
     {
+      "at": "2026-12-22 13:00",
+      "folder": "videos/98-без-разницы",
+      "ai_label": true,
+      "grid": true,
+      "note": "Words Russians say every day #2 (brief 2026-12-22-1300); motion PASS 8.5, post-qa PASS 2026-12-20. publisher 2026-12-20"
+    },
+    {
       "at": "2026-12-22 17:00",
       "folder": "videos/85-не свисти дома",
       "ai_label": true,
@@ -480,6 +487,13 @@
       "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14",
       "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0); 2026-12-14 21:00 -> 2026-12-23 13:00 (2026-12-15 publisher, by hand: failed 12-14 21:00 (OAuth 190); first normal slot not claimed by a brief / meme slot that keeps 2 normal Reels a day; not on 12-24 next to the «Да ну!» Say-it brief)",
       "grid": true
+    },
+    {
+      "at": "2026-12-23 21:00",
+      "folder": "videos/99-слушай",
+      "ai_label": true,
+      "grid": true,
+      "note": "Words Russians say every day #3 (brief 2026-12-23-2100); motion PASS 7.0, post-qa PASS 2026-12-20. publisher 2026-12-20"
     },
     {
       "at": "2026-12-24 11:00",
