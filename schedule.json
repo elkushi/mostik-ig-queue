@@ -423,11 +423,25 @@
       "folder": "carousels/19-новогодний стол"
     },
     {
+      "at": "2026-12-21 13:00",
+      "folder": "videos/96-понятно",
+      "ai_label": true,
+      "grid": true,
+      "note": "Words Russians say every day #1 (brief 2026-12-21-1300); motion PASS 8.5, post-qa PASS 2026-12-20. showrunner 2026-12-20"
+    },
+    {
       "at": "2026-12-21 17:00",
       "folder": "videos/84-улыбка без причины",
       "ai_label": true,
       "note": "series Surviving in Russia ep. 4 (brief cmo/briefs/done/2026-12-15-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 8.5; publisher 2026-12-17 night: the day after ep. 3 #81, own day, no other Karim situation on 12-21 (rule 12: only T #60 + the 21:00 re-render-37 brief); brief 2026-12-21-1700 (11 time zones fact) needs a new date before 12-31",
       "grid": true
+    },
+    {
+      "at": "2026-12-21 21:00",
+      "folder": "videos/97-Саша Маша",
+      "ai_label": true,
+      "grid": true,
+      "note": "Your name in Russian Part 2 (brief 2026-12-21-2100); motion PASS 7.0, post-qa PASS 2026-12-20. showrunner 2026-12-20"
     },
     {
       "at": "2026-12-22 10:00",
@@ -455,14 +469,6 @@
       "grid": true
     },
     {
-      "at": "2026-12-23 10:00",
-      "folder": "videos/57-выходите notebook",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
-      "reslot": "2026-12-15 23:00 -> 2026-12-23 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 23:00 (OAuth 190 checkpoint); first Trial day without a Trial or a Trial brief (1 Trial a day))"
-    },
-    {
       "at": "2026-12-23 11:00",
       "folder": "carousels/29-садитесь или сядьте",
       "ai_label": false
@@ -474,13 +480,6 @@
       "note": "series Say it like a Russian ep. 2 (brief cmo/briefs/done/2026-12-08-1300.json); post-qa PASS 2026-12-14 after line-5 re-voice repair, motion PASS 9.0; showrunner 2026-12-14",
       "reslot": "2026-12-19 13:00 -> 2026-12-14 21:00 (2026-12-14 CMO engagement fix (publisher): CMO swap for #80; post-qa + motion PASS 9.0); 2026-12-14 21:00 -> 2026-12-23 13:00 (2026-12-15 publisher, by hand: failed 12-14 21:00 (OAuth 190); first normal slot not claimed by a brief / meme slot that keeps 2 normal Reels a day; not on 12-24 next to the «Да ну!» Say-it brief)",
       "grid": true
-    },
-    {
-      "at": "2026-12-24 10:00",
-      "folder": "videos/62-девушка notebook",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "reslot": "2026-12-16 10:00 -> 2026-12-24 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 10:00 (OAuth 190 checkpoint); next free Trial day)"
     },
     {
       "at": "2026-12-24 11:00",
@@ -618,6 +617,24 @@
       "ai_label": true,
       "grid": true,
       "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/57-выходите notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "HOLD 2026-12-20 showrunner (CMO 12-18: notebook Trials stop; week-2026-12-21.md); was 2026-12-23 10:00; slot goes to E3-R2 Trials later if they pass",
+      "reslot": "2026-12-15 23:00 -> 2026-12-23 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 23:00 (OAuth 190 checkpoint); first Trial day without a Trial or a Trial brief (1 Trial a day))",
+      "hold": true
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/62-девушка notebook",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "reslot": "2026-12-16 10:00 -> 2026-12-24 10:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 10:00 (OAuth 190 checkpoint); next free Trial day)",
+      "hold": true,
+      "note": "HOLD 2026-12-20 showrunner (CMO 12-18: notebook Trials stop; week-2026-12-21.md); was 2026-12-24 10:00; slot goes to E3-R2 Trials later if they pass"
     },
     {
       "at": "2099-01-01 00:00",
