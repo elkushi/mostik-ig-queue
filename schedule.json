@@ -349,7 +349,8 @@
     {
       "at": "2026-12-18 11:00",
       "folder": "carousels/33-да ну",
-      "ai_label": false
+      "ai_label": false,
+      "note": "LINKED to videos/100-да ну (caption says \"Full cheat sheet on our page\"): when stranded posts are re-slotted, 33 must go out on or before the day #100 posts (2026-12-24); if #100 moves, 33 moves with it. Set 2026-12-21."
     },
     {
       "at": "2026-12-18 13:00",
@@ -802,6 +803,20 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
+    },
+    {
+      "at": "2026-12-24 13:00",
+      "folder": "videos/100-да ну",
+      "ai_label": true,
+      "grid": true,
+      "note": "Say it like a Russian #да ну (brief 2026-12-24-1300); motion PASS 8.5, post-qa PASS 2026-12-21. Carousel 33-да ну must post on or before this day. publisher 2026-12-21"
+    },
+    {
+      "at": "2026-12-24 21:00",
+      "folder": "videos/101-Карим эпизод 4 мандарины",
+      "ai_label": true,
+      "grid": true,
+      "note": "Karim in Moscow ep. 4 (brief 2026-12-24-2100); motion PASS 8.5, post-qa PASS 2026-12-21; caption re-checked after keyword-line FIX. publisher 2026-12-21"
     }
   ]
 }
