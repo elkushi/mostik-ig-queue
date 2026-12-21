@@ -477,6 +477,13 @@
       "grid": true
     },
     {
+      "at": "2026-12-23 10:00",
+      "folder": "videos/107-вокзал",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "E3-R2 W1 (brief cmo/briefs/done/2026-12-23-1000.json); motion PASS 8.0, post-qa PASS 2026-12-21. Took the slot of held #57. publisher 2026-12-21"
+    },
+    {
       "at": "2026-12-23 11:00",
       "folder": "carousels/29-садитесь или сядьте",
       "ai_label": false
@@ -528,6 +535,13 @@
       "ai_label": true,
       "grid": true,
       "note": "Karim in Moscow ep. 4 (brief 2026-12-24-2100); motion PASS 8.5, post-qa PASS 2026-12-21; caption re-checked after keyword-line FIX. publisher 2026-12-21"
+    },
+    {
+      "at": "2026-12-24 23:00",
+      "folder": "videos/106-дело пять уровней stick",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "stick re-render of #37 (brief cmo/briefs/done/2026-12-22-2300.json); motion PASS 8.0, post-qa PASS 2026-12-21. Briefed 12-22 23:00 but 12-22 already has Trial #59 (CMO 12-14: 1 Trial a day); 12-24 is the first day without a Trial. publisher 2026-12-21"
     },
     {
       "at": "2026-12-25 10:00",
