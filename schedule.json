@@ -490,6 +490,13 @@
       "grid": true
     },
     {
+      "at": "2026-12-23 17:00",
+      "folder": "videos/102-тоска",
+      "ai_label": true,
+      "grid": true,
+      "note": "Russia in 30 seconds, B2 (brief cmo/briefs/done/2026-12-23-1700.json); motion PASS 8.5, post-qa PASS. showrunner 2026-12-21"
+    },
+    {
       "at": "2026-12-23 21:00",
       "folder": "videos/99-слушай",
       "ai_label": true,
@@ -501,11 +508,26 @@
       "folder": "carousels/22-пожелания на 2027"
     },
     {
-      "at": "2026-12-24 17:00",
-      "folder": "videos/31-Снегурочка",
+      "at": "2026-12-24 13:00",
+      "folder": "videos/100-да ну",
       "ai_label": true,
-      "reslot": "2026-12-12 21:00 -> 2026-12-17 21:00 (2026-12-11 publisher: series #76 Reading challenge A1 took 12-12 21:00 per CMO 2026-12-10; New Year topic kept before 12-31; not 12-16 next to #42 (both Russia in 30 seconds), and 12-17 21:00 is a normal slot no series will claim); 2026-12-17 21:00 -> 2026-12-20 17:00 (2026-12-14 CMO engagement fix (publisher): 12-17 21:00 reserved for the meme Reel; New Year topic before 12-31; placeholder until brief 2026-12-20-1700 passes); 2026-12-20 17:00 -> 2026-12-24 17:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 3 #81 (series rule); New Year topic stays before 12-31; 12-24 = brief 13:00 «Да ну!» + this)",
-      "grid": true
+      "grid": true,
+      "note": "Say it like a Russian #да ну (brief 2026-12-24-1300); motion PASS 8.5, post-qa PASS 2026-12-21. Carousel 33-да ну must post on or before this day. publisher 2026-12-21"
+    },
+    {
+      "at": "2026-12-24 17:00",
+      "folder": "videos/103-как скажешь",
+      "ai_label": true,
+      "grid": true,
+      "note": "Words Russians say every day #4 (brief 2026-12-25-2100); motion PASS 8.5, post-qa PASS. showrunner 2026-12-21",
+      "reslot": "2026-12-25 21:00 -> 2026-12-24 17:00 (2026-12-21 showrunner: 12-25 already has T #65 + #78 + #35 = cap of 3; 12-24 17:00 taken from #31 Снегурочка (moved to 12-28 13:00); #4 posts right after #3 (12-23 21:00) and before #5 (12-26 13:00); other 12-24 Reels: #100 Say it like a Russian, #101 Karim situation, so rule 12 holds)"
+    },
+    {
+      "at": "2026-12-24 21:00",
+      "folder": "videos/101-Карим эпизод 4 мандарины",
+      "ai_label": true,
+      "grid": true,
+      "note": "Karim in Moscow ep. 4 (brief 2026-12-24-2100); motion PASS 8.5, post-qa PASS 2026-12-21; caption re-checked after keyword-line FIX. publisher 2026-12-21"
     },
     {
       "at": "2026-12-25 10:00",
@@ -578,6 +600,13 @@
       "at": "2026-12-28 11:00",
       "folder": "carousels/25-не ври",
       "reslot": "2026-12-15 11:00 -> 2026-12-28 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 11:00 (OAuth 190 checkpoint); first empty carousel slot, 1 a day at 11:00)"
+    },
+    {
+      "at": "2026-12-28 13:00",
+      "folder": "videos/31-Снегурочка",
+      "ai_label": true,
+      "reslot": "2026-12-12 21:00 -> 2026-12-17 21:00 (2026-12-11 publisher: series #76 Reading challenge A1 took 12-12 21:00 per CMO 2026-12-10; New Year topic kept before 12-31; not 12-16 next to #42 (both Russia in 30 seconds), and 12-17 21:00 is a normal slot no series will claim); 2026-12-17 21:00 -> 2026-12-20 17:00 (2026-12-14 CMO engagement fix (publisher): 12-17 21:00 reserved for the meme Reel; New Year topic before 12-31; placeholder until brief 2026-12-20-1700 passes); 2026-12-20 17:00 -> 2026-12-24 17:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 3 #81 (series rule); New Year topic stays before 12-31; 12-24 = brief 13:00 «Да ну!» + this); 2026-12-24 17:00 -> 2026-12-28 13:00 (2026-12-21 showrunner: Words Russians say #4 (#103) must sit between #3 (12-23) and #5 (12-26 13:00) and 12-25 is full; 12-28 13:00 is unbriefed, 3 Reels/day, New Year topic stays before 12-31)",
+      "grid": true
     },
     {
       "at": "2026-12-28 17:00",
@@ -803,20 +832,6 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
-    },
-    {
-      "at": "2026-12-24 13:00",
-      "folder": "videos/100-да ну",
-      "ai_label": true,
-      "grid": true,
-      "note": "Say it like a Russian #да ну (brief 2026-12-24-1300); motion PASS 8.5, post-qa PASS 2026-12-21. Carousel 33-да ну must post on or before this day. publisher 2026-12-21"
-    },
-    {
-      "at": "2026-12-24 21:00",
-      "folder": "videos/101-Карим эпизод 4 мандарины",
-      "ai_label": true,
-      "grid": true,
-      "note": "Karim in Moscow ep. 4 (brief 2026-12-24-2100); motion PASS 8.5, post-qa PASS 2026-12-21; caption re-checked after keyword-line FIX. publisher 2026-12-21"
     }
   ]
 }
