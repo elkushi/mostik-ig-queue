@@ -562,6 +562,13 @@
       "reslot": "2026-12-14 11:00 -> 2026-12-26 11:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 11:00 (OAuth 190); first free carousel slot, 1 a day)"
     },
     {
+      "at": "2026-12-26 13:00",
+      "folder": "videos/104-я в шоке",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Words Russians say every day #5 (brief done/2026-12-26-1300.json); motion PASS 8.0, post-qa PASS 2026-12-21"
+    },
+    {
       "at": "2026-12-26 17:00",
       "folder": "videos/42-с наступающим",
       "ai_label": true,
@@ -581,6 +588,13 @@
       "ai_label": false,
       "experiment": "E6",
       "reslot": "2026-12-14 19:00 -> 2026-12-27 11:00 (2026-12-15 publisher, by hand: failed 12-14 19:00 (OAuth 190); carousels 1/day at 11:00, first empty slot)"
+    },
+    {
+      "at": "2026-12-27 13:00",
+      "folder": "videos/105-мягко говоря",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Words Russians say every day #6 (brief done/2026-12-27-1300.json); motion PASS 7.0, post-qa PASS 2026-12-21"
     },
     {
       "at": "2026-12-27 17:00",

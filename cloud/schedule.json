@@ -335,6 +335,15 @@
    "grid": false
   },
   {
+   "at": "2026-12-26 13:00",
+   "type": "reel",
+   "id": "reel-672d3c4403",
+   "story": true,
+   "trial": null,
+   "ai_label": true,
+   "grid": true
+  },
+  {
    "at": "2026-12-26 17:00",
    "type": "reel",
    "id": "reel-a5f338ede3",
@@ -360,6 +369,15 @@
    "trial": null,
    "ai_label": false,
    "grid": false
+  },
+  {
+   "at": "2026-12-27 13:00",
+   "type": "reel",
+   "id": "reel-6d855b9816",
+   "story": true,
+   "trial": null,
+   "ai_label": true,
+   "grid": true
   },
   {
    "at": "2026-12-27 17:00",
