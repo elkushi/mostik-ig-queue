@@ -128,15 +128,6 @@
    "grid": true
   },
   {
-   "at": "2026-12-21 10:00",
-   "type": "reel",
-   "id": "reel-792584fae1",
-   "story": false,
-   "trial": "SS_PERFORMANCE",
-   "ai_label": true,
-   "grid": false
-  },
-  {
    "at": "2026-12-21 11:00",
    "type": "carousel",
    "id": "carousel-ffa8bcd68d",
@@ -263,6 +254,15 @@
    "grid": true
   },
   {
+   "at": "2026-12-24 10:00",
+   "type": "reel",
+   "id": "reel-f006e454f9",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
    "at": "2026-12-24 11:00",
    "type": "carousel",
    "id": "carousel-22820c1d01",
@@ -342,6 +342,15 @@
    "trial": null,
    "ai_label": true,
    "grid": true
+  },
+  {
+   "at": "2026-12-25 23:00",
+   "type": "reel",
+   "id": "reel-ba46b10bbf",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
   },
   {
    "at": "2026-12-26 11:00",
@@ -504,6 +513,15 @@
    "trial": null,
    "ai_label": true,
    "grid": true
+  },
+  {
+   "at": "2099-01-01 00:00",
+   "type": "reel",
+   "id": "reel-792584fae1",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
   }
  ]
 }

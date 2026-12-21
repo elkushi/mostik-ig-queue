@@ -412,14 +412,6 @@
       "grid": true
     },
     {
-      "at": "2026-12-21 10:00",
-      "folder": "videos/60-выходите pixel",
-      "trial": "SS_PERFORMANCE",
-      "ai_label": true,
-      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
-      "reslot": "2026-12-14 23:00 -> 2026-12-21 10:00 (2026-12-15 publisher, by hand: failed 12-14 23:00 (OAuth 190); first Trial slot without a brief (12-17 23:00, 12-19/12-20 briefed))"
-    },
-    {
       "at": "2026-12-21 11:00",
       "folder": "carousels/19-новогодний стол"
     },
@@ -511,6 +503,12 @@
       "note": "Words Russians say every day #3 (brief 2026-12-23-2100); motion PASS 7.0, post-qa PASS 2026-12-20. publisher 2026-12-20"
     },
     {
+      "at": "2026-12-24 10:00",
+      "folder": "videos/108-голубой синий",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-24 11:00",
       "folder": "carousels/22-пожелания на 2027"
     },
@@ -569,6 +567,12 @@
       "ai_label": true,
       "reslot": "2026-12-14 13:00 -> 2026-12-16 21:00 (2026-12-14 publisher: series #77 Words from your language ep. 2 took 12-14 13:00 per CMO 2026-12-10; 12-17 13:00 / 12-18 17:00 / 21:00 skipped: Karim situations #69 (12-17) and #73 (12-18) are there, rule 12; no other situation Reel on 12-16); 2026-12-16 21:00 -> 2026-12-25 17:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-16 21:00 (OAuth 190 checkpoint); Karim situation, so its own day away from #69/#73/#79/#81/#84/#85 (rule 12); 12-23 / 12-24 full under the cap)",
       "grid": true
+    },
+    {
+      "at": "2026-12-25 23:00",
+      "folder": "videos/109-озеро Байкал",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
     },
     {
       "at": "2026-12-26 11:00",
@@ -689,6 +693,14 @@
       "ai_label": true,
       "grid": true,
       "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
+    },
+    {
+      "at": "2099-01-01 00:00",
+      "folder": "videos/60-выходите pixel",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "kept: rule-12 soft, E4 design; showrunner 2026-12-14",
+      "reslot": "2026-12-14 23:00 -> 2026-12-21 10:00 (2026-12-15 publisher, by hand: failed 12-14 23:00 (OAuth 190); first Trial slot without a brief (12-17 23:00, 12-19/12-20 briefed))"
     },
     {
       "at": "2099-01-01 00:00",
