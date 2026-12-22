@@ -575,6 +575,13 @@
       "ai_label": true
     },
     {
+      "at": "2026-12-26 10:00",
+      "folder": "videos/112-вокзал paintings",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "E3-R2 W2 twin of #107 (brief cmo/briefs/done/2026-12-26-1000.json); motion PASS 7.5, post-qa PASS"
+    },
+    {
       "at": "2026-12-26 11:00",
       "folder": "carousels/26-я наелся",
       "reslot": "2026-12-14 11:00 -> 2026-12-26 11:00 (2026-12-14 CMO engagement fix (publisher): failed 12-14 11:00 (OAuth 190); first free carousel slot, 1 a day)"
@@ -599,6 +606,13 @@
       "ai_label": true,
       "grid": true,
       "note": "series Say it like a Russian Part 3 (brief done/2026-12-18-1300.json); motion PASS 8.0, post-qa PASS. Part 2 #78 moved to 12-25 13:00 so it posts first. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-27 10:00",
+      "folder": "videos/114-голубой синий paintings",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "E3-R2 W2 twin of #108 (brief 2026-12-27-1000); motion PASS 8.0, post-qa PASS"
     },
     {
       "at": "2026-12-27 11:00",
@@ -630,9 +644,10 @@
     },
     {
       "at": "2026-12-28 10:00",
-      "folder": "videos/110-кто или кот",
+      "folder": "videos/113-день 1 и сегодня",
       "trial": "SS_PERFORMANCE",
-      "ai_label": true
+      "ai_label": true,
+      "note": "building-in-public Day 27 (brief 2026-12-26-2300); motion PASS 8.0, post-qa PASS; Day 29 takes 12-30 10:00, Day 31 #110 12-31 10:00"
     },
     {
       "at": "2026-12-28 11:00",
@@ -705,6 +720,13 @@
       "ai_label": true,
       "grid": true,
       "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-31 10:00",
+      "folder": "videos/110-кто или кот",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "reslot": "2026-12-28 10:00 -> 2026-12-31 10:00 (2026-12-22 publisher: building Reels post in day order Day 27 #113 (12-28) -> Day 29 (12-30 10:00) -> Day 31 #110)"
     },
     {
       "at": "2099-01-01 00:00",
