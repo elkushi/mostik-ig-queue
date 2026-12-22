@@ -1,0 +1,9 @@
+Day 31 of building a Russian app: who vs cat
+
+«Кто» (who) and «кот» (cat) use the same three letters. Inside lesson 2 of our app: you listen and pick, pick the picture, type with a keypad of only the letters you know, then say it out loud and compare. Get it wrong and the app tells you why. «Кто там?» (who's there) «Там кот.» (there's a cat there)
+
+What's the first Russian word you ever typed?
+
+Photo (cat on keyboard): Famartin, Wikimedia Commons, CC BY-SA 4.0.
+
+#learnrussian #russianforbeginners #buildinpublic #russianalphabet

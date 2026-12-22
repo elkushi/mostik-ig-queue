@@ -629,6 +629,12 @@
       "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
     },
     {
+      "at": "2026-12-28 10:00",
+      "folder": "videos/110-кто или кот",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2026-12-28 11:00",
       "folder": "carousels/25-не ври",
       "reslot": "2026-12-15 11:00 -> 2026-12-28 11:00 (2026-12-17 publisher, night run for showrunner, by hand: failed 12-15 11:00 (OAuth 190 checkpoint); first empty carousel slot, 1 a day at 11:00)"
@@ -653,6 +659,12 @@
       "ai_label": true,
       "grid": true,
       "note": "series Russian Memes Explained ep. 2 (brief done/2026-12-18-2100.json); motion PASS 7.0, post-qa PASS. End line promises next meme tomorrow: ep. 3 reserved 12-29 21:00 (brief 2026-12-19-2100). showrunner 2026-12-19"
+    },
+    {
+      "at": "2026-12-29 10:00",
+      "folder": "videos/111-прописи",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
     },
     {
       "at": "2026-12-29 11:00",
