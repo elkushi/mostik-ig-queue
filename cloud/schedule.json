@@ -533,6 +533,15 @@
    "grid": true
   },
   {
+   "at": "2026-12-30 10:00",
+   "type": "reel",
+   "id": "reel-0f1ec2675d",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
    "at": "2026-12-30 13:00",
    "type": "reel",
    "id": "reel-1a2a76744b",

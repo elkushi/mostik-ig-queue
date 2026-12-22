@@ -1,0 +1,7 @@
+Day 29 of building a Russian app: the voice that said «то́чка»
+
+In four of our videos, the AI voice read a full stop out loud as «то́чка» (dot, full stop). A listen-back check caught it before they went out. Now every new Reel passes four checks: stress marks and Cyrillic only, a source for every fact, an AI reviewer for the Russian, and a final listen-back with a frame check. No human teacher checks yet, so we show our sources. Bonus: «И то́чка!» = and that's final.
+
+What's the hardest Russian word for you to say?
+
+#learnrussian #buildinpublic #russianlanguage #aivoice

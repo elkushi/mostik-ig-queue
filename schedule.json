@@ -647,7 +647,8 @@
       "folder": "videos/113-день 1 и сегодня",
       "trial": "SS_PERFORMANCE",
       "ai_label": true,
-      "note": "building-in-public Day 27 (brief 2026-12-26-2300); motion PASS 8.0, post-qa PASS; Day 29 takes 12-30 10:00, Day 31 #110 12-31 10:00"
+      "note": "building-in-public Day 27 (brief 2026-12-26-2300); motion PASS 8.0, post-qa PASS; Day 29 takes 12-30 10:00, Day 31 #110 12-31 10:00",
+      "chain_note": "chain #113 (Day 27) -> #115 (Day 29) -> #110 (Day 31): keep in this order if re-slotted by hand; reslot.py has no chain rule"
     },
     {
       "at": "2026-12-28 11:00",
@@ -708,6 +709,13 @@
       "grid": true
     },
     {
+      "at": "2026-12-30 10:00",
+      "folder": "videos/115-точка",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "building-in-public Day 29 (brief 2026-12-27-2300); editor 18, motion PASS 8.0, post-qa PASS (2026-12-22). Building chain order Day 27 #113 -> Day 29 #115 -> Day 31 #110: reslot.py has no chain rule (it cascades the trial lane by time, one slot each, in order, and stops at the first empty slot), so after a failure check these three by hand."
+    },
+    {
       "at": "2026-12-30 13:00",
       "folder": "videos/30-на здоровье",
       "ai_label": true,
@@ -726,7 +734,8 @@
       "folder": "videos/110-кто или кот",
       "trial": "SS_PERFORMANCE",
       "ai_label": true,
-      "reslot": "2026-12-28 10:00 -> 2026-12-31 10:00 (2026-12-22 publisher: building Reels post in day order Day 27 #113 (12-28) -> Day 29 (12-30 10:00) -> Day 31 #110)"
+      "reslot": "2026-12-28 10:00 -> 2026-12-31 10:00 (2026-12-22 publisher: building Reels post in day order Day 27 #113 (12-28) -> Day 29 (12-30 10:00) -> Day 31 #110)",
+      "chain_note": "chain #113 (Day 27) -> #115 (Day 29) -> #110 (Day 31): keep in this order if re-slotted by hand; reslot.py has no chain rule"
     },
     {
       "at": "2099-01-01 00:00",
