@@ -506,6 +506,24 @@
    "grid": false
   },
   {
+   "at": "2026-12-30 11:00",
+   "type": "carousel",
+   "id": "carousel-f8ad16e726",
+   "story": false,
+   "trial": null,
+   "ai_label": false,
+   "grid": false
+  },
+  {
+   "at": "2026-12-31 11:00",
+   "type": "carousel",
+   "id": "carousel-6c2af91e35",
+   "story": false,
+   "trial": null,
+   "ai_label": false,
+   "grid": false
+  },
+  {
    "at": "2026-12-29 13:00",
    "type": "reel",
    "id": "reel-f9121623c3",
