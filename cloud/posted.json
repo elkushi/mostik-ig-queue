@@ -654,5 +654,10 @@
   "status": "error",
   "error": "HTTP 400 POST https://graph.facebook.com/v21.0/17841478414645508/media → OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
   "at": "2026-12-24 13:01"
+ },
+ "2026-12-24 17:00|reel-d498e48937|reel": {
+  "status": "error",
+  "error": "HTTP 400 POST https://graph.facebook.com/v21.0/17841478414645508/media → OAuthException 190: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
+  "at": "2026-12-24 17:00"
  }
 }
