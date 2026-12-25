@@ -693,11 +693,12 @@
       "ai_label": false
     },
     {
-      "at": "2026-12-30 23:00",
+      "at": "2027-01-01 23:00",
       "folder": "videos/116-эрмитажные коты",
       "trial": "SS_PERFORMANCE",
       "ai_label": true,
-      "note": "Did you know, Hermitage cats; motion PASS 8.0, post-qa PASS 2026-12-25. publisher 2026-12-25 on showrunner order"
+      "note": "Did you know, Hermitage cats; motion PASS 8.0, post-qa PASS 2026-12-25. publisher 2026-12-25 on showrunner order",
+      "reslot": "2026-12-30 23:00 -> 2027-01-01 23:00 (2026-12-25 showrunner: 12-30 already has Trial #115; CMO 12-14 limit is 1 Trial a day; 01-01 had no Reel)"
     },
     {
       "at": "2026-12-31 11:00",
