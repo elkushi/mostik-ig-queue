@@ -693,6 +693,13 @@
       "ai_label": false
     },
     {
+      "at": "2026-12-30 23:00",
+      "folder": "videos/116-эрмитажные коты",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "Did you know, Hermitage cats; motion PASS 8.0, post-qa PASS 2026-12-25. publisher 2026-12-25 on showrunner order"
+    },
+    {
       "at": "2026-12-31 11:00",
       "folder": "carousels/43-просьба не курить",
       "ai_label": false
@@ -730,7 +737,8 @@
       "folder": "videos/30-на здоровье",
       "ai_label": true,
       "reslot": "2026-12-12 17:00 -> 2026-12-15 17:00 (2026-12-11 publisher: series #75 Surviving in Russia ep. 1 took 12-12 17:00 per CMO 2026-12-10; first empty normal slot; not a Karim situation; not on 12-16 next to #42, same phrase-explainer structure, rule 12); 2026-12-15 17:00 -> 2026-12-19 17:00 (2026-12-14 showrunner: series #81 Surviving in Russia ep. 3 took 12-15 17:00 per CMO 2026-12-10 series rule; 12-17 13:00 kept for Words from your language; nearest free normal slot; rule 12 holds on 12-19: only #72 da-net-navernoe (Say it like a Russian), #30 is a stick wrong-vs-right phrase Reel; the 12-19 17:00 Countdown brief (Ирония судьбы fact) needs another slot when it renders); 2026-12-19 17:00 -> 2026-12-25 13:00 (2026-12-17 publisher, night run for showrunner, by hand: pushed by Surviving ep. 2 #79 (series rule); first normal slot under the 2-normal cap not claimed by a brief / meme; not on 12-26 next to #42 (same phrase-explainer structure, rule 12)) ; 2026-12-25 13:00 -> 2026-12-30 13:00 (2026-12-19 showrunner: Part 2 #78 took 12-25 13:00; 12-26 13:00 would put #30 beside #42, same phrase-explainer structure, rule 12; 12-30 has only #90 and no phrase-explainer; empty 12-26 13:00 is under the 2-normal cap)",
-      "grid": true
+      "grid": true,
+      "note": "2026-12-25: video.mp4 + caption.md replaced (old version named Polish, rule 18; 35.33 s); motion PASS 8.5, post-qa PASS 2026-12-25. Slot unchanged."
     },
     {
       "at": "2026-12-30 17:00",
@@ -925,6 +933,12 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
+    },
+    {
+      "at": "2027-01-01 11:00",
+      "folder": "carousels/23-слова-паразиты",
+      "ai_label": false,
+      "note": "post-qa G6 PASS 2026-12-25. publisher 2026-12-25"
     }
   ]
 }
