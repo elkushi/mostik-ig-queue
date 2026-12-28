@@ -767,6 +767,15 @@
    "grid": true
   },
   {
+   "at": "2027-01-05 10:00",
+   "type": "reel",
+   "id": "reel-9d6586759c",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
    "at": "2027-01-05 17:00",
    "type": "reel",
    "id": "reel-7ea13a4510",
@@ -788,6 +797,24 @@
    "at": "2099-01-01 00:00",
    "type": "reel",
    "id": "reel-792584fae1",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
+   "at": "2027-01-07 10:00",
+   "type": "reel",
+   "id": "reel-8a20172832",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
+   "at": "2027-01-08 10:00",
+   "type": "reel",
+   "id": "reel-06a27d503a",
    "story": false,
    "trial": "SS_PERFORMANCE",
    "ai_label": true,

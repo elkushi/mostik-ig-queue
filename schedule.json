@@ -890,6 +890,12 @@
       "was_at": "2026-12-27 21:00"
     },
     {
+      "at": "2027-01-05 10:00",
+      "folder": "videos/135-из рук вон плохо",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
       "at": "2027-01-05 17:00",
       "folder": "videos/133-самовар",
       "ai_label": true,
@@ -1081,6 +1087,18 @@
       "folder": "videos/21-ну",
       "ai_label": true,
       "hold": "hard FIX (Latin-letter Russian), held until the stick-man re-render; slot given to a clean Reel 2026-12-07"
+    },
+    {
+      "at": "2027-01-07 10:00",
+      "folder": "videos/137-река Волга",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
+    },
+    {
+      "at": "2027-01-08 10:00",
+      "folder": "videos/138-дача",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true
     }
   ]
 }
