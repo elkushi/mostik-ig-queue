@@ -416,7 +416,7 @@
    "grid": true
   },
   {
-   "at": "2026-12-27 17:00",
+   "at": "2026-12-28 17:00",
    "type": "reel",
    "id": "reel-bdc4472e09",
    "story": true,
@@ -446,6 +446,15 @@
    "at": "2026-12-28 13:00",
    "type": "reel",
    "id": "reel-edace84385",
+   "story": true,
+   "trial": null,
+   "ai_label": true,
+   "grid": true
+  },
+  {
+   "at": "2026-12-29 17:00",
+   "type": "reel",
+   "id": "reel-fb89d903bb",
    "story": true,
    "trial": null,
    "ai_label": true,
@@ -515,6 +524,15 @@
    "grid": true
   },
   {
+   "at": "2026-12-30 17:00",
+   "type": "reel",
+   "id": "reel-2fd7d86f53",
+   "story": true,
+   "trial": null,
+   "ai_label": true,
+   "grid": true
+  },
+  {
    "at": "2026-12-29 21:00",
    "type": "reel",
    "id": "reel-1c109a2cf6",
@@ -542,7 +560,7 @@
    "grid": true
   },
   {
-   "at": "2026-12-30 17:00",
+   "at": "2026-12-31 17:00",
    "type": "reel",
    "id": "reel-e33d7e6326",
    "story": true,
@@ -572,6 +590,33 @@
    "at": "2027-01-01 11:00",
    "type": "carousel",
    "id": "carousel-fe622593e7",
+   "story": false,
+   "trial": null,
+   "ai_label": false,
+   "grid": false
+  },
+  {
+   "at": "2026-12-30 21:00",
+   "type": "reel",
+   "id": "reel-0fd8befa66",
+   "story": true,
+   "trial": null,
+   "ai_label": true,
+   "grid": true
+  },
+  {
+   "at": "2027-01-02 11:00",
+   "type": "carousel",
+   "id": "carousel-7f94eec8b9",
+   "story": false,
+   "trial": null,
+   "ai_label": false,
+   "grid": false
+  },
+  {
+   "at": "2027-01-03 11:00",
+   "type": "carousel",
+   "id": "carousel-09a45a165f",
    "story": false,
    "trial": null,
    "ai_label": false,

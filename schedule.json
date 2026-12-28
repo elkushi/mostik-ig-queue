@@ -631,11 +631,11 @@
       "note": "series Words Russians say every day #6 (brief done/2026-12-27-1300.json); motion PASS 7.0, post-qa PASS 2026-12-21"
     },
     {
-      "at": "2026-12-27 17:00",
+      "at": "2026-12-28 17:00",
       "folder": "videos/86-желание",
       "ai_label": true,
       "grid": true,
-      "note": "series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
+      "note": "re-slotted 12-27 17:00 -> 12-28 17:00 (failed, OAuth 190). Countdown order 86 (12-28) -> 88 (12-29) -> 89 (12-30) -> 90 (12-31), all 17:00; keep it if re-slotted | earlier: series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
     },
     {
       "at": "2099-01-01 00:00",
@@ -667,13 +667,12 @@
       "grid": true
     },
     {
-      "at": "2099-01-01 00:00",
+      "at": "2026-12-29 17:00",
       "folder": "videos/88-салат",
       "ai_label": true,
       "grid": true,
-      "note": "held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19",
-      "was_at": "2026-12-28 17:00",
-      "hold": true
+      "note": "hold released 2026-12-28: re-cut without the old source, motion + post-qa PASS 12-28 | earlier: held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19",
+      "was_at": "2026-12-28 17:00"
     },
     {
       "at": "2026-12-28 21:00",
@@ -719,13 +718,12 @@
       "grid": true
     },
     {
-      "at": "2099-01-01 00:00",
+      "at": "2026-12-30 17:00",
       "folder": "videos/89-судьба",
       "ai_label": true,
       "grid": true,
-      "note": "held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19",
-      "was_at": "2026-12-29 17:00",
-      "hold": true
+      "note": "hold released 2026-12-28: re-cut without the old source, motion + post-qa PASS 12-28 | earlier: held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19",
+      "was_at": "2026-12-29 17:00"
     },
     {
       "at": "2026-12-29 21:00",
@@ -750,11 +748,11 @@
       "note": "2026-12-25: video.mp4 + caption.md replaced (old version named Polish, rule 18; 35.33 s); motion PASS 8.5, post-qa PASS 2026-12-25. Slot unchanged."
     },
     {
-      "at": "2026-12-30 17:00",
+      "at": "2026-12-31 17:00",
       "folder": "videos/90-январь",
       "ai_label": true,
       "grid": true,
-      "note": "series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
+      "note": "moved 12-30 17:00 -> 12-31 17:00 (2026-12-28, after #89) | earlier: series Countdown to Но́вый год 4/4 finale (brief done/2026-12-20-1700.json); motion PASS 8.0, post-qa PASS. showrunner 2026-12-19"
     },
     {
       "at": "2026-12-31 10:00",
@@ -948,6 +946,25 @@
       "folder": "carousels/23-слова-паразиты",
       "ai_label": false,
       "note": "post-qa G6 PASS 2026-12-25. publisher 2026-12-25"
+    },
+    {
+      "at": "2026-12-30 21:00",
+      "folder": "videos/117-Карим эпизод 5 пакет",
+      "ai_label": true,
+      "grid": true,
+      "note": "series Karim in Moscow ep. 5; motion PASS 8.5, post-qa PASS 2026-12-28"
+    },
+    {
+      "at": "2027-01-02 11:00",
+      "folder": "carousels/44-ответы на спасибо",
+      "ai_label": false,
+      "note": "post-qa PASS 2026-12-28"
+    },
+    {
+      "at": "2027-01-03 11:00",
+      "folder": "carousels/45-на кассе",
+      "ai_label": false,
+      "note": "post-qa PASS 2026-12-28"
     }
   ]
 }
