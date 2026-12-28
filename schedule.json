@@ -1006,6 +1006,34 @@
       "ai_label": true,
       "grid": true,
       "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 evening"
+    },
+    {
+      "at": "2027-01-02 17:00",
+      "folder": "videos/124-царь-колокол",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
+    },
+    {
+      "at": "2027-01-02 21:00",
+      "folder": "videos/125-блин",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
+    },
+    {
+      "at": "2027-01-03 13:00",
+      "folder": "videos/126-ещё бы",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
+    },
+    {
+      "at": "2027-01-03 17:00",
+      "folder": "videos/128-матрёшка",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
     }
   ]
 }
