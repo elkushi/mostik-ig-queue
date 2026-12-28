@@ -720,6 +720,24 @@
    "trial": null,
    "ai_label": true,
    "grid": true
+  },
+  {
+   "at": "2027-01-02 10:00",
+   "type": "reel",
+   "id": "reel-f3a579d555",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
+  },
+  {
+   "at": "2027-01-03 10:00",
+   "type": "reel",
+   "id": "reel-a656b75f0c",
+   "story": false,
+   "trial": "SS_PERFORMANCE",
+   "ai_label": true,
+   "grid": false
   }
  ]
 }

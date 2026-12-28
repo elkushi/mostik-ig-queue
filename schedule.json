@@ -1034,6 +1034,20 @@
       "ai_label": true,
       "grid": true,
       "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
+    },
+    {
+      "at": "2027-01-02 10:00",
+      "folder": "videos/127-голос метро",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "motion 9.5 + post-qa PASS 2026-12-28; publisher 2026-12-28 third pass"
+    },
+    {
+      "at": "2027-01-03 10:00",
+      "folder": "videos/129-Оймякон мороз",
+      "trial": "SS_PERFORMANCE",
+      "ai_label": true,
+      "note": "motion 9.5 + post-qa PASS 2026-12-28; publisher 2026-12-28 third pass"
     }
   ]
 }
