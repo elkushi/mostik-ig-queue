@@ -854,6 +854,27 @@
       "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 second pass"
     },
     {
+      "at": "2027-01-03 21:00",
+      "folder": "videos/130-мука и мука",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 fifth pass; nobody has listened by ear to the му́ка / мука́ clips; stress confirmed by measurement only"
+    },
+    {
+      "at": "2027-01-04 13:00",
+      "folder": "videos/131-сколько лет сколько зим",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 fifth pass"
+    },
+    {
+      "at": "2027-01-04 17:00",
+      "folder": "videos/133-самовар",
+      "ai_label": true,
+      "grid": true,
+      "note": "motion + post-qa PASS 2026-12-28; publisher 2026-12-28 fifth pass"
+    },
+    {
       "at": "2027-01-04 21:00",
       "folder": "videos/87-мем заливная рыба",
       "ai_label": true,
