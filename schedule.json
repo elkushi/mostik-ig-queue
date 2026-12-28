@@ -455,11 +455,13 @@
       "note": "Words Russians say every day #2 (brief 2026-12-22-1300); motion PASS 8.5, post-qa PASS 2026-12-20. publisher 2026-12-20"
     },
     {
-      "at": "2026-12-22 17:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/85-не свисти дома",
       "ai_label": true,
       "note": "series Surviving in Russia ep. 5 (brief cmo/briefs/done/2026-12-16-1700.json); post-qa PASS 2026-12-17 hard = [], motion PASS 9.0; publisher 2026-12-17 night: the day after ep. 4 #84 (its caption promises the next rule tomorrow); no other Karim situation on 12-22 (T #59, 21:00 прописи brief); replaces retired #15 не свисти",
-      "grid": true
+      "grid": true,
+      "was_at": "2026-12-22 17:00",
+      "hold": "2026-12-28: The Moscow Times credit; caption.md is fixed, on-screen chip must be checked / re-cut and pass post-qa first"
     },
     {
       "at": "2026-12-22 21:00",
@@ -636,11 +638,13 @@
       "note": "series Countdown to Но́вый год 1/4 (brief cmo/briefs/done/2026-12-17-1700.json); motion PASS 8.5, post-qa PASS 2026-12-19. Parts 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
     },
     {
-      "at": "2026-12-27 21:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/87-мем заливная рыба",
       "ai_label": true,
       "grid": true,
-      "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19"
+      "note": "series Russian Memes Explained ep. 1 (brief done/2026-12-17-2100.json); motion PASS 7.5, post-qa PASS. End line promises next meme tomorrow: ep. 2 reserved 12-28 21:00 (brief 2026-12-18-2100). Series rule: if the next part isn't PASS by 12-26, hold this and tell the showrunner. showrunner 2026-12-19",
+      "was_at": "2026-12-27 21:00",
+      "hold": "2026-12-28: The Moscow Times credit; caption.md is fixed, on-screen chip must be checked / re-cut and pass post-qa first"
     },
     {
       "at": "2026-12-28 10:00",
