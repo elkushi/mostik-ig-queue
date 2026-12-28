@@ -663,11 +663,13 @@
       "grid": true
     },
     {
-      "at": "2026-12-28 17:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/88-салат",
       "ai_label": true,
       "grid": true,
-      "note": "series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19"
+      "note": "held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 2/4 (brief done/2026-12-18-1700.json); motion PASS 8.0, post-qa PASS 2026-12-19. 3/4 and 4/4 queued 12-29 17:00 and 12-30 17:00 (all 4 parts PASS). showrunner 2026-12-19",
+      "was_at": "2026-12-28 17:00",
+      "hold": true
     },
     {
       "at": "2026-12-28 21:00",
@@ -713,11 +715,13 @@
       "grid": true
     },
     {
-      "at": "2026-12-29 17:00",
+      "at": "2099-01-01 00:00",
       "folder": "videos/89-судьба",
       "ai_label": true,
       "grid": true,
-      "note": "series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19"
+      "note": "held 2026-12-28 showrunner: source chip and caption credit The Moscow Times (fact-checker: 'undesirable organisation' in Russia since July 2024); re-cut the chip with a clean source line, then post-qa, then re-slot before 12-31 | earlier: series Countdown to Но́вый год 3/4 (brief cmo/briefs/done/2026-12-19-1700.json); motion PASS 7.5, post-qa PASS 2026-12-19; once-only «Без него́…» accepted as soft. showrunner 2026-12-19",
+      "was_at": "2026-12-29 17:00",
+      "hold": true
     },
     {
       "at": "2026-12-29 21:00",
